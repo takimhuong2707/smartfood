@@ -1,0 +1,1602 @@
+[
+  {
+    "_id": {
+      "$oid": "6afda85801ac689efe9e8329"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Hôm nay bạn chưa ghi nhận bữa nào nên chưa có số liệu kcal. Mục tiêu của bạn khoảng 1221 kcal (giảm cân), đã gồm bmr và tdee.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T13:30:00.651Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T13:30:00.651Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afda85801ac689efe9e8328"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "H�m nay m�nh an bao nhi�u calo r?i?",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T13:30:00.651Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T13:30:00.651Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdab73e3a252bc4d0fe696"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Hôm nay tôi ăn bao nhiêu kcal",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T13:43:15.853Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T13:43:15.853Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdab73e3a252bc4d0fe697"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Hôm nay bạn chưa ghi nhận bữa nào nên chưa có số liệu kcal. Mục tiêu của bạn khoảng 1221 kcal (giảm cân), đã gồm bmr và tdee.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T13:43:15.853Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T13:43:15.853Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdab82e3a252bc4d0fe698"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Một tô bún bò bao nhiêu kcal?",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T13:43:30.017Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T13:43:30.017Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdab82e3a252bc4d0fe699"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Khẩu phần chuẩn của Bún bò Huế là 600 g, tương ứng 1 tô. Nó có khoảng 540 kcal.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T13:43:30.017Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T13:43:30.017Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdab92e3a252bc4d0fe69a"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Ủa hôm nay tôi có ăn bánh canh rồi mà",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T13:43:46.839Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T13:43:46.839Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdab92e3a252bc4d0fe69b"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Hôm nay bạn chưa ghi nhận bữa nào nên chưa có số liệu kcal. Mục tiêu của bạn khoảng 1221 kcal (giảm cân), đã gồm bmr và tdee.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T13:43:46.840Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T13:43:46.840Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdaba0e3a252bc4d0fe69c"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Giảm cân nên ăn bao nhiêu calo?",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T13:44:00.547Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T13:44:00.547Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdaba0e3a252bc4d0fe69d"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Ứng dụng đặt kcal mục tiêu thấp hơn TDEE khoảng 300 đến 500 kcal mỗi ngày, tương ứng khoảng 0,25 đến 0,5 kg mỗi tuần, đủ chậm để giữ được cơ và duy trì lâu dài.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T13:44:00.547Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T13:44:00.547Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdabbbe3a252bc4d0fe69e"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Ghi ra số bữa ăn trong vòng 1 tuần của tôi",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T13:44:27.607Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T13:44:27.607Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdabbbe3a252bc4d0fe69f"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Hôm nay bạn chưa ghi nhận bữa nào nên chưa có số liệu kcal. Mục tiêu của bạn khoảng 1221 kcal (giảm cân), đủ chậm để giữ được cơ và duy trì lâu dài.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T13:44:27.607Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T13:44:27.607Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdabc7e3a252bc4d0fe6a0"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Tôi tên gì",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T13:44:39.735Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T13:44:39.735Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdabc7e3a252bc4d0fe6a1"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Mình chưa có hồ sơ của bạn nên chưa thể cho số liệu chính xác. Bạn hãy nhập tuổi, giới tính, chiều cao, cân nặng, mức độ vận động và mục tiêu ăn mỗi ngày để mình tính nhé.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T13:44:39.735Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T13:44:39.735Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdafe6c3a3cf084955a40a"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Tôi tên gì",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T14:02:14.233Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T14:02:14.233Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdafe6c3a3cf084955a40b"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Chào bạn Hương! Dưới đây là thông tin hồ sơ của bạn trên SmartFood:\n• Họ và tên: Hương\n• Giới tính: Nữ\n• Độ tuổi: 21 tuổi (sinh năm 2005)\n• Chiều cao: 156 cm | Cân nặng: 47 kg (BMI: 19.3 - Thể trạng cân đối)\n• Mức độ vận động: Vận động nhẹ (đi lại nhẹ, 1-3 ngày/tuần)\n• Mục tiêu hiện tại: Giảm cân\n• Mục tiêu năng lượng: 1.200 kcal/ngày (BMR: 1179 kcal, TDEE: 1621 kcal)\n\nHồ sơ của bạn đã được kết nối với trợ lý. Bạn có thể hỏi mình bất kỳ câu hỏi nào về gợi ý thực đơn hôm nay nhé!",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T14:02:14.234Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T14:02:14.234Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdafe6c3a3cf084955a40d"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Dưới đây là thống kê các bữa ăn của bạn trong 7 ngày qua:\n\n📅 Thứ Tư, 18/11/2026 (1 bữa - Tổng: 444 kcal):\n   • Bữa Tối (20:42): Bánh canh - 444 kcal\n\n📅 Thứ Hai, 16/11/2026 (1 bữa - Tổng: 740 kcal):\n   • Bữa Phụ (22:46): Cơm tấm - 740 kcal\n\n📅 Thứ Bảy, 14/11/2026 (4 bữa - Tổng: 1.572 kcal):\n   • Bữa Phụ (22:46): Bánh chưng - 228 kcal\n   • Bữa Phụ (22:29): Bánh canh - 444 kcal\n   • Bữa Tối (17:18): Bánh canh - 450 kcal\n   • Bữa Trưa (16:50): Bánh canh - 450 kcal\n\n📊 Tổng cộng: 6 bữa ăn ghi nhận trong 3 ngày, tổng năng lượng: 2.756 kcal (trung bình ~919 kcal/ngày).\nHãy tiếp tục duy trì chụp món đều đặn để theo dõi dinh dưỡng chính xác nhất!",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T14:02:14.498Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T14:02:14.498Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdafe6c3a3cf084955a40c"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Ghi ra số bữa ăn trong vòng 1 tuần của tôi",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T14:02:14.498Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T14:02:14.498Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdb1d44e8cb355f62897f8"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Dưới đây là thống kê các bữa ăn của bạn trong 7 ngày qua:\n\n📅 Thứ Tư, 18/11/2026 (2 bữa - Tổng: 1.184 kcal):\n   • Bữa Phụ (21:06): Cơm tấm - 740 kcal\n   • Bữa Tối (20:42): Bánh canh - 444 kcal\n\n📅 Thứ Hai, 16/11/2026 (1 bữa - Tổng: 740 kcal):\n   • Bữa Phụ (22:46): Cơm tấm - 740 kcal\n\n📅 Thứ Bảy, 14/11/2026 (4 bữa - Tổng: 1.572 kcal):\n   • Bữa Phụ (22:46): Bánh chưng - 228 kcal\n   • Bữa Phụ (22:29): Bánh canh - 444 kcal\n   • Bữa Tối (17:18): Bánh canh - 450 kcal\n   • Bữa Trưa (16:50): Bánh canh - 450 kcal\n\n📊 Tổng cộng: 7 bữa ăn ghi nhận trong 3 ngày, tổng năng lượng: 3.496 kcal (trung bình ~1.165 kcal/ngày).\nHãy tiếp tục duy trì chụp món đều đặn để theo dõi dinh dưỡng chính xác nhất!",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T14:10:28.090Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T14:10:28.090Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdb1d44e8cb355f62897f7"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Đưa ra lời khuyên 1 tuần tôi nên ăn gì",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T14:10:28.090Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T14:10:28.090Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdbfa36f3cb5cc3c073798"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Một tô bún bò bao nhiêu kcal?",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T15:09:23.127Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T15:09:23.127Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdbfa36f3cb5cc3c073799"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Khẩu phần chuẩn của Bún bò Huế là 600 g, tương ứng 1 tô. Nó có khoảng 540 kcal.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T15:09:23.127Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T15:09:23.127Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdbfaa6f3cb5cc3c07379a"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Hôm nay tôi còn ăn được bao nhiêu?",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T15:09:30.949Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T15:09:30.949Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdbfaa6f3cb5cc3c07379b"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Hôm nay bạn đã ăn 1184 kcal trên mục tiêu 1871 kcal (tăng cơ), còn khoảng 687 kcal. Bạn có thể chia phần còn lại cho các bữa sau, ưu tiên bữa có đủ rau, đạm nạc và một lượng tinh bột vừa phải.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T15:09:30.949Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T15:09:30.949Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdbfb56f3cb5cc3c07379c"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Giảm cân nên ăn bao nhiêu calo?",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T15:09:41.692Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T15:09:41.692Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdbfb56f3cb5cc3c07379d"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Mục tiêu giảm cân của ứng dụng đặt kcal mục tiêu thấp hơn TDEE khoảng 300 đến 500 kcal mỗi ngày, tương ứng khoảng 0,25 đến 0,5 kg mỗi tuần. Mức giảm vừa phải này đủ chậm để giữ được cơ và duy trì lâu dài.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T15:09:41.692Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T15:09:41.692Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdbfc26f3cb5cc3c07379e"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Đưa ra lịch 1 tuần vừa r của tôi",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T15:09:54.172Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T15:09:54.172Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdbfc26f3cb5cc3c07379f"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Dưới đây là thống kê các bữa ăn của bạn trong 7 ngày qua:\n\n📅 Thứ Tư, 18/11/2026 (2 bữa - Tổng: 1.184 kcal):\n   • Bữa Phụ (21:06): Cơm tấm - 740 kcal\n   • Bữa Tối (20:42): Bánh canh - 444 kcal\n\n📅 Thứ Hai, 16/11/2026 (1 bữa - Tổng: 740 kcal):\n   • Bữa Phụ (22:46): Cơm tấm - 740 kcal\n\n📅 Thứ Bảy, 14/11/2026 (4 bữa - Tổng: 1.572 kcal):\n   • Bữa Phụ (22:46): Bánh chưng - 228 kcal\n   • Bữa Phụ (22:29): Bánh canh - 444 kcal\n   • Bữa Tối (17:18): Bánh canh - 450 kcal\n   • Bữa Trưa (16:50): Bánh canh - 450 kcal\n\n📊 Tổng cộng: 7 bữa ăn ghi nhận trong 3 ngày, tổng năng lượng: 3.496 kcal (trung bình ~1.165 kcal/ngày).\nHãy tiếp tục duy trì chụp món đều đặn để theo dõi dinh dưỡng chính xác nhất!",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T15:09:54.172Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T15:09:54.172Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdbfcd6f3cb5cc3c0737a0"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Tôi tên gì",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T15:10:05.963Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T15:10:05.963Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdbfcd6f3cb5cc3c0737a1"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Chào bạn Hương! Dưới đây là thông tin hồ sơ của bạn trên SmartFood:\n• Họ và tên: Hương\n• Giới tính: Nữ\n• Độ tuổi: 21 tuổi (sinh năm 2005)\n• Chiều cao: 156 cm | Cân nặng: 47 kg (BMI: 19.3 - Thể trạng cân đối)\n• Mức độ vận động: Vận động nhẹ (đi lại nhẹ, 1-3 ngày/tuần)\n• Mục tiêu hiện tại: Tăng cơ bắp\n• Mục tiêu năng lượng: 1.971 kcal/ngày (BMR: 1179 kcal, TDEE: 1621 kcal)\n\nHồ sơ của bạn đã được kết nối với trợ lý. Bạn có thể hỏi mình bất kỳ câu hỏi nào về gợi ý thực đơn hôm nay nhé!",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T15:10:05.963Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T15:10:05.963Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdbfd86f3cb5cc3c0737a2"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Giảm cân nên ăn bao nhiêu calo?",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T15:10:16.946Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T15:10:16.946Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdbfd86f3cb5cc3c0737a3"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Ứng dụng đặt kcal mục tiêu thấp hơn TDEE khoảng 300 đến 500 kcal mỗi ngày, tương ứng khoảng 0,25 đến 0,5 kg mỗi tuần. Mức giảm vừa phải này đủ chậm để giữ được cơ và duy trì lâu dài.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T15:10:16.946Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T15:10:16.946Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdbfe16f3cb5cc3c0737a4"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Hôm nay tôi còn ăn được bao nhiêu?",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T15:10:25.344Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T15:10:25.344Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdbfe16f3cb5cc3c0737a5"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Hôm nay bạn đã ăn 1184 kcal trên mục tiêu 1871 kcal (tăng cơ), còn khoảng 687 kcal. Bạn có thể chia phần còn lại cho các bữa sau, ưu tiên món nhiều đạm và nhiều rau.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T15:10:25.344Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T15:10:25.344Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdc00b6f3cb5cc3c0737af"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Hôm nay tôi còn ăn được bao nhiêu?",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T15:11:07.998Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T15:11:07.998Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdc00b6f3cb5cc3c0737b0"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Hôm nay bạn đã ăn 1746 kcal trên mục tiêu 1871 kcal (tăng cơ), còn khoảng 687 kcal. Bạn có thể chia phần còn lại cho các bữa sau, ưu tiên món nhiều đạm và nhiều rau.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T15:11:07.998Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T15:11:07.998Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdc01d6f3cb5cc3c0737b1"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Phở bò có nhiều đạm không?",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T15:11:25.531Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T15:11:25.531Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdc01d6f3cb5cc3c0737b2"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Một khẩu phần chuẩn Phở (500 g) có khoảng 25 g protein.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T15:11:25.531Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T15:11:25.531Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdc0256f3cb5cc3c0737b3"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Một tô bún bò bao nhiêu kcal?",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T15:11:33.479Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T15:11:33.479Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdc0256f3cb5cc3c0737b4"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Một khẩu phần chuẩn Bún bò Huế (600 g) có khoảng 540 kcal.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-11-18T15:11:33.479Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T15:11:33.479Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bb72d789da394f331c10"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Hôm nay bạn đã ăn 317 kcal trên mục tiêu 1871 kcal (tăng cơ), còn khoảng 1554 kcal. Bạn có thể chia phần còn lại cho các bữa sau và ưu tiên món nhiều đạm, nhiều rau.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:37:38.714Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:37:38.714Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bb72d789da394f331c0f"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Hôm nay tôi còn bao nhiêu kcal, tôi đang hướng đến mục tiêu nào",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:37:38.714Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:37:38.714Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bb92d789da394f331c12"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Một khẩu phần chuẩn Bún bò Huế (600 g) có khoảng 540 kcal.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:38:10.520Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:38:10.520Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bb92d789da394f331c11"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Một tô bún bò bao nhiêu kcal?",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:38:10.520Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:38:10.520Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bb99d789da394f331c14"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Hôm nay bạn đã ăn 317 kcal trên mục tiêu 1871 kcal (tăng cơ), còn khoảng 1554 kcal. Bạn có thể chia phần còn lại cho các bữa sau và ưu tiên món nhiều đạm, nhiều rau.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:38:17.270Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:38:17.270Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bb99d789da394f331c13"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Hôm nay tôi còn ăn được bao nhiêu?",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:38:17.270Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:38:17.270Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bbb1d789da394f331c17"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Hôm nay bạn đã ăn 317 kcal trên mục tiêu 1871 kcal (tăng cơ), còn khoảng 1554 kcal. Bạn có thể chia phần còn lại cho các bữa sau và ưu tiên món nhiều đạm, nhiều rau.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:38:41.291Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:38:41.291Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bbb1d789da394f331c16"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Hôm nay tôi còn ăn được bao nhiêu?",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:38:41.291Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:38:41.291Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bbc4d789da394f331c19"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Một số món ít kcal trong bảng dinh dưỡng: Canh chua (150 kcal), Nem chua (170 kcal), Gỏi cuốn (180 kcal); mỗi món tính theo một khẩu phần chuẩn. Hôm nay bạn còn khoảng 1554 kcal.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:39:00.647Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:39:00.647Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bbc4d789da394f331c18"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Gợi ý món tối nay dưới 500 kcal",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:39:00.647Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:39:00.647Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bbcdd789da394f331c1b"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Một khẩu phần chuẩn Phở (500 g) có khoảng 25 g protein.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:39:09.788Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:39:09.788Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bbcdd789da394f331c1a"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Phở bò có nhiều đạm không?",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:39:09.788Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:39:09.788Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bbd5d789da394f331c1d"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Ứng dụng đặt kcal mục tiêu thấp hơn TDEE khoảng 300 đến 500 kcal mỗi ngày, tương ứng khoảng 0,25 đến 0,5 kg mỗi tuần. Mức giảm vừa phải này đủ chậm để giữ được cơ và duy trì lâu dài.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:39:17.350Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:39:17.350Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bbd5d789da394f331c1c"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Giảm cân nên ăn bao nhiêu calo?",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:39:17.350Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:39:17.350Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bbffd789da394f331c1f"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Không cần thay đổi nhiều về kcal, tập trung vào chất lượng bữa ăn như đủ rau, đủ đạm, hạn chế đồ chiên rán và đồ ngọt. Hôm nay bạn đã ăn 317 kcal, vượt mục tiêu 1871 kcal khoảng 255 kcal.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:39:59.942Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:39:59.942Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bbffd789da394f331c1e"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Muốn cân bằng thì một ngày nên ăn bao nhiêu kcal",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:39:59.942Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:39:59.942Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bc33d789da394f331c22"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Hôm nay bạn đã ăn 317 kcal trên mục tiêu 1221 kcal (giảm cân), còn khoảng 904 kcal. Bạn có thể chia phần còn lại cho các bữa sau, ưu tiên bữa có đủ rau và đạm nạc.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:40:51.738Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:40:51.738Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bc33d789da394f331c21"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Hôm nay tôi còn ăn được bao nhiêu?",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:40:51.738Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:40:51.738Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bc40d789da394f331c24"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Hôm nay bạn đã ăn 317 kcal trên mục tiêu 1221 kcal (giảm cân), còn khoảng 904 kcal. Bạn có thể chia phần còn lại cho các bữa sau, ưu tiên bữa có đủ rau và đạm nạc.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:41:04.802Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:41:04.802Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bc40d789da394f331c23"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Hôm nay tôi còn ăn được bao nhiêu?",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:41:04.802Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:41:04.802Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bc63d789da394f331c26"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Mình chưa có hồ sơ nào của bạn để phân tích. Bạn hãy nhập tuổi, giới tính, chiều cao, cân nặng và mức vận động của bạn cùng các mục tiêu kcal, mình sẽ tính giúp ngay nhé.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:41:39.904Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:41:39.904Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bc63d789da394f331c25"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Liệt kê ra khẩu phần ăn của tôi trong vòng 1 tháng vừa rồi",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:41:39.904Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:41:39.904Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bca1d789da394f331c29"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Chào bạn Hương! Dưới đây là thông tin hồ sơ của bạn trên SmartFood:\n• Họ và tên: Hương\n• Giới tính: Nữ\n• Độ tuổi: 21 tuổi (sinh năm 2005)\n• Chiều cao: 156 cm | Cân nặng: 47 kg (BMI: 19.3 - Thể trạng cân đối)\n• Mức độ vận động: Vận động nhẹ (đi lại nhẹ, 1-3 ngày/tuần)\n• Mục tiêu hiện tại: Giảm cân\n• Mục tiêu năng lượng: 1.200 kcal/ngày (BMR: 1179 kcal, TDEE: 1621 kcal)\n\nHồ sơ của bạn đã được kết nối với trợ lý. Bạn có thể hỏi mình bất kỳ câu hỏi nào về gợi ý thực đơn hôm nay nhé!",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:42:41.116Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:42:41.116Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bca1d789da394f331c28"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Tôi tên gì",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:42:41.116Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:42:41.116Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bcb4d789da394f331c2b"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Dưới đây là thống kê các bữa ăn của bạn trong 7 ngày qua:\n\n📅 Thứ Năm, 17/12/2026 (1 bữa - Tổng: 317 kcal):\n   • Bữa Tối (17:36): Bánh cuốn - 317 kcal\n\n📊 Tổng cộng: 1 bữa ăn ghi nhận trong 1 ngày, tổng năng lượng: 317 kcal (trung bình ~317 kcal/ngày).\nHãy tiếp tục duy trì chụp món đều đặn để theo dõi dinh dưỡng chính xác nhất!",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:43:00.048Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:43:00.048Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bcb4d789da394f331c2a"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Liệt kê khẩu phần ăn 1 tuần cho tôi",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:43:00.048Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:43:00.048Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bce3d789da394f331c2e"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Chào bạn Hương! Dưới đây là thông tin hồ sơ của bạn trên SmartFood:\n• Họ và tên: Hương\n• Giới tính: Nữ\n• Độ tuổi: 21 tuổi (sinh năm 2005)\n• Chiều cao: 156 cm | Cân nặng: 46 kg (BMI: 18.9 - Thể trạng cân đối)\n• Mức độ vận động: Vận động nhẹ (đi lại nhẹ, 1-3 ngày/tuần)\n• Mục tiêu hiện tại: Giảm cân\n• Mục tiêu năng lượng: 1.200 kcal/ngày (BMR: 1169 kcal, TDEE: 1607 kcal)\n\nHồ sơ của bạn đã được kết nối với trợ lý. Bạn có thể hỏi mình bất kỳ câu hỏi nào về gợi ý thực đơn hôm nay nhé!",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:43:47.311Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:43:47.311Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bce3d789da394f331c2d"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Tôi tên gì",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:43:47.311Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:43:47.311Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bcf4d789da394f331c30"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Mục tiêu mỗi ngày của bạn (giảm cân) là khoảng 1207 kcal, 74 g protein, 34 g chất béo, 151 g carbohydrate và 17 g chất xơ. Đây là mức tối thiểu an toàn; bạn có thể điều chỉnh khẩu phần cho hợp khẩu vị.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:44:04.920Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:44:04.920Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bcf4d789da394f331c2f"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Tôi nên ăn bao nhiêu kcal một ngày",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:44:04.919Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:44:04.919Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bda5d789da394f331c32"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Chào bạn Hương! Dưới đây là thông tin hồ sơ của bạn trên SmartFood:\n• Họ và tên: Hương\n• Giới tính: Nữ\n• Độ tuổi: 21 tuổi (sinh năm 2005)\n• Chiều cao: 156 cm | Cân nặng: 46 kg (BMI: 18.9 - Thể trạng cân đối)\n• Mức độ vận động: Vận động nhẹ (đi lại nhẹ, 1-3 ngày/tuần)\n• Mục tiêu hiện tại: Giảm cân\n• Mục tiêu năng lượng: 1.200 kcal/ngày (BMR: 1169 kcal, TDEE: 1607 kcal)\n\nHồ sơ của bạn đã được kết nối với trợ lý. Bạn có thể hỏi mình bất kỳ câu hỏi nào về gợi ý thực đơn hôm nay nhé!",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:47:01.426Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:47:01.426Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bda5d789da394f331c31"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Tôi tên gì",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:47:01.426Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:47:01.426Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bdb5d789da394f331c34"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Hôm nay bạn đã ăn 317 kcal trên mục tiêu 1207 kcal (giảm cân), còn khoảng 890 kcal. Bạn có thể chia phần còn lại cho các bữa sau, ưu tiên món nhiều đạm và nhiều rau.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:47:17.593Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:47:17.593Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bdb5d789da394f331c33"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Tôi còn khoảng bao nhiêu kcal trong ngày",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:47:17.592Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:47:17.592Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bdc5d789da394f331c36"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Khẩu phần chuẩn của Bún bò Huế là 600 g, tương ứng 1 tô. Nó có khoảng 540 kcal.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:47:33.733Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:47:33.733Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bdc5d789da394f331c35"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Một tô bún bò bao nhiêu kcal?",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:47:33.732Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:47:33.732Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bdced789da394f331c38"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Dưới đây là thống kê các bữa ăn của bạn trong 7 ngày qua:\n\n📅 Thứ Năm, 17/12/2026 (1 bữa - Tổng: 317 kcal):\n   • Bữa Tối (17:36): Bánh cuốn - 317 kcal\n\n📊 Tổng cộng: 1 bữa ăn ghi nhận trong 1 ngày, tổng năng lượng: 317 kcal (trung bình ~317 kcal/ngày).\nHãy tiếp tục duy trì chụp món đều đặn để theo dõi dinh dưỡng chính xác nhất!",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:47:42.595Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:47:42.595Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bdced789da394f331c37"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Liệt kê thực đơn 1 tuần của tôi",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-17T10:47:42.595Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:47:42.595Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b24a3b2b2d2f15c5ba059b9"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "assistant",
+    "content": "Khẩu phần chuẩn của Bún bò Huế là 600 g, tương ứng 1 tô. Nó có khoảng 540 kcal.",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-18T03:08:34.931Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-18T03:08:34.931Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b24a3b2b2d2f15c5ba059b8"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "role": "user",
+    "content": "Một tô bún bò bao nhiêu kcal?",
+    "toolsUsed": [],
+    "matchedFoodIds": [],
+    "foundInDb": true,
+    "createdAt": {
+      "$date": "2026-12-18T03:08:34.931Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-18T03:08:34.931Z"
+    },
+    "__v": 0
+  }
+]

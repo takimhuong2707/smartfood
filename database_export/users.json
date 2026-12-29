@@ -1,0 +1,518 @@
+[
+  {
+    "_id": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "email": "huongtk.23itb@vku.udn.vn",
+    "passwordHash": "$2b$10$4cUt0dmcp60Snq/4AQMjueoE15ZcH5fPEOMkfMKuWlRdbBTvDsAPS",
+    "role": "user",
+    "fullName": "Hương",
+    "activityLevel": "light",
+    "goal": "lose",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-14T03:42:33.139Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:43:26.118Z"
+    },
+    "__v": 0,
+    "birthYear": 2005,
+    "gender": "female",
+    "targets": {
+      "bmr": 1169,
+      "tdee": 1607,
+      "kcal": 1200,
+      "protein": 83,
+      "carb": 143,
+      "fat": 33
+    },
+    "note": {
+      "text": "Ăn sạch sống khỏe mỗi ngày!",
+      "createdAt": {
+        "$date": "2026-11-27T14:05:22.804Z"
+      },
+      "expiresAt": {
+        "$date": "2026-11-28T13:05:22.804Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0446eb07e9c3ca174956ce"
+    },
+    "email": "quynhntd.23itb@vku.udn.vn",
+    "passwordHash": "$2b$10$0hz1VzDEj1dAcOhzQfpjGumtzqBGOKeKUlDFyTMDiS.ZTFDmAoyu6",
+    "role": "user",
+    "fullName": "Quỳnh Nguyễn",
+    "activityLevel": "sedentary",
+    "goal": "maintain",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-23T14:00:11.753Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T14:05:23.635Z"
+    },
+    "__v": 0,
+    "birthYear": 2000,
+    "gender": "female",
+    "targets": {
+      "bmr": 1047,
+      "tdee": 1256,
+      "kcal": 1256,
+      "protein": 72,
+      "carb": 163,
+      "fat": 35
+    },
+    "note": {
+      "text": "Đang theo chế độ cân bằng dinh dưỡng",
+      "createdAt": {
+        "$date": "2026-11-27T14:05:22.804Z"
+      },
+      "expiresAt": {
+        "$date": "2026-11-28T13:05:22.804Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b050c39484bbc0e7fad4205"
+    },
+    "email": "admin@smartfood.local",
+    "passwordHash": "$2b$10$tnCFnEl00HLJvNb4i.DuNuYfTdHPy.EYloL1T/jDWIxOWtECVMLMy",
+    "role": "admin",
+    "fullName": "Administrator",
+    "activityLevel": "light",
+    "goal": "maintain",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-24T04:02:01.124Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T14:05:23.687Z"
+    },
+    "__v": 0,
+    "avatarUrl": "/avatars/6b050c39484bbc0e7fad4205-1795531911103-ecff8270.jpg",
+    "story": {
+      "imageUrl": "/stories/6b050c39484bbc0e7fad4205-1795533083566-cd29abb0.mp4",
+      "mediaType": "video",
+      "caption": "",
+      "bgTheme": "sunset",
+      "createdAt": {
+        "$date": "2026-11-24T15:11:28.103Z"
+      },
+      "expiresAt": {
+        "$date": "2026-11-25T15:11:28.103Z"
+      }
+    },
+    "note": {
+      "text": "Trực vận hành hệ thống SmartFood",
+      "createdAt": {
+        "$date": "2026-11-27T14:05:22.804Z"
+      },
+      "expiresAt": {
+        "$date": "2026-11-28T13:05:22.804Z"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cd84f65a08ff8f521b"
+    },
+    "email": "demo.1@smartfood.local",
+    "passwordHash": "$2b$10$7FusQTy01k67B4z61HyAE.ztrrN0h1nUD8MAFHtYacIvSb3pT8V5O",
+    "role": "user",
+    "fullName": "Demo User 1",
+    "activityLevel": "light",
+    "goal": "maintain",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-23T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-23T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cd84f65a08ff8f521c"
+    },
+    "email": "demo.2@smartfood.local",
+    "passwordHash": "$2b$10$7FusQTy01k67B4z61HyAE.ztrrN0h1nUD8MAFHtYacIvSb3pT8V5O",
+    "role": "user",
+    "fullName": "Demo User 2",
+    "activityLevel": "light",
+    "goal": "maintain",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-22T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-22T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cd84f65a08ff8f521d"
+    },
+    "email": "demo.3@smartfood.local",
+    "passwordHash": "$2b$10$7FusQTy01k67B4z61HyAE.ztrrN0h1nUD8MAFHtYacIvSb3pT8V5O",
+    "role": "user",
+    "fullName": "Demo User 3",
+    "activityLevel": "light",
+    "goal": "maintain",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-21T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-21T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cd84f65a08ff8f521e"
+    },
+    "email": "demo.4@smartfood.local",
+    "passwordHash": "$2b$10$7FusQTy01k67B4z61HyAE.ztrrN0h1nUD8MAFHtYacIvSb3pT8V5O",
+    "role": "user",
+    "fullName": "Demo User 4",
+    "activityLevel": "light",
+    "goal": "maintain",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-20T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cd84f65a08ff8f521f"
+    },
+    "email": "demo.5@smartfood.local",
+    "passwordHash": "$2b$10$7FusQTy01k67B4z61HyAE.ztrrN0h1nUD8MAFHtYacIvSb3pT8V5O",
+    "role": "user",
+    "fullName": "Demo User 5",
+    "activityLevel": "light",
+    "goal": "maintain",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-19T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-19T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cd84f65a08ff8f5220"
+    },
+    "email": "demo.6@smartfood.local",
+    "passwordHash": "$2b$10$7FusQTy01k67B4z61HyAE.ztrrN0h1nUD8MAFHtYacIvSb3pT8V5O",
+    "role": "user",
+    "fullName": "Demo User 6",
+    "activityLevel": "light",
+    "goal": "maintain",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-18T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cd84f65a08ff8f5221"
+    },
+    "email": "demo.7@smartfood.local",
+    "passwordHash": "$2b$10$7FusQTy01k67B4z61HyAE.ztrrN0h1nUD8MAFHtYacIvSb3pT8V5O",
+    "role": "user",
+    "fullName": "Demo User 7",
+    "activityLevel": "light",
+    "goal": "maintain",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-17T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-17T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cd84f65a08ff8f5222"
+    },
+    "email": "demo.8@smartfood.local",
+    "passwordHash": "$2b$10$7FusQTy01k67B4z61HyAE.ztrrN0h1nUD8MAFHtYacIvSb3pT8V5O",
+    "role": "user",
+    "fullName": "Demo User 8",
+    "activityLevel": "light",
+    "goal": "maintain",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-16T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-16T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cd84f65a08ff8f5223"
+    },
+    "email": "demo.9@smartfood.local",
+    "passwordHash": "$2b$10$7FusQTy01k67B4z61HyAE.ztrrN0h1nUD8MAFHtYacIvSb3pT8V5O",
+    "role": "user",
+    "fullName": "Demo User 9",
+    "activityLevel": "light",
+    "goal": "maintain",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-15T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-15T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514ce84f65a08ff8f5224"
+    },
+    "email": "demo.10@smartfood.local",
+    "passwordHash": "$2b$10$7FusQTy01k67B4z61HyAE.ztrrN0h1nUD8MAFHtYacIvSb3pT8V5O",
+    "role": "user",
+    "fullName": "Demo User 10",
+    "activityLevel": "light",
+    "goal": "maintain",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-14T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514ce84f65a08ff8f5225"
+    },
+    "email": "demo.11@smartfood.local",
+    "passwordHash": "$2b$10$7FusQTy01k67B4z61HyAE.ztrrN0h1nUD8MAFHtYacIvSb3pT8V5O",
+    "role": "user",
+    "fullName": "Demo User 11",
+    "activityLevel": "light",
+    "goal": "maintain",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-13T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-13T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514ce84f65a08ff8f5226"
+    },
+    "email": "demo.12@smartfood.local",
+    "passwordHash": "$2b$10$7FusQTy01k67B4z61HyAE.ztrrN0h1nUD8MAFHtYacIvSb3pT8V5O",
+    "role": "user",
+    "fullName": "Demo User 12",
+    "activityLevel": "light",
+    "goal": "maintain",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-12T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-12T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514ce84f65a08ff8f5227"
+    },
+    "email": "demo.13@smartfood.local",
+    "passwordHash": "$2b$10$7FusQTy01k67B4z61HyAE.ztrrN0h1nUD8MAFHtYacIvSb3pT8V5O",
+    "role": "user",
+    "fullName": "Demo User 13",
+    "activityLevel": "light",
+    "goal": "maintain",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-11T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-11T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514ce84f65a08ff8f5228"
+    },
+    "email": "demo.14@smartfood.local",
+    "passwordHash": "$2b$10$7FusQTy01k67B4z61HyAE.ztrrN0h1nUD8MAFHtYacIvSb3pT8V5O",
+    "role": "user",
+    "fullName": "Demo User 14",
+    "activityLevel": "light",
+    "goal": "maintain",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-10T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-10T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514ce84f65a08ff8f5229"
+    },
+    "email": "demo.15@smartfood.local",
+    "passwordHash": "$2b$10$7FusQTy01k67B4z61HyAE.ztrrN0h1nUD8MAFHtYacIvSb3pT8V5O",
+    "role": "user",
+    "fullName": "Demo User 15",
+    "activityLevel": "light",
+    "goal": "maintain",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-09T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-09T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514ce84f65a08ff8f522a"
+    },
+    "email": "demo.16@smartfood.local",
+    "passwordHash": "$2b$10$7FusQTy01k67B4z61HyAE.ztrrN0h1nUD8MAFHtYacIvSb3pT8V5O",
+    "role": "user",
+    "fullName": "Demo User 16",
+    "activityLevel": "light",
+    "goal": "maintain",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-08T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-08T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514ce84f65a08ff8f522b"
+    },
+    "email": "demo.17@smartfood.local",
+    "passwordHash": "$2b$10$7FusQTy01k67B4z61HyAE.ztrrN0h1nUD8MAFHtYacIvSb3pT8V5O",
+    "role": "user",
+    "fullName": "Demo User 17",
+    "activityLevel": "light",
+    "goal": "maintain",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-07T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-07T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514ce84f65a08ff8f522c"
+    },
+    "email": "demo.18@smartfood.local",
+    "passwordHash": "$2b$10$7FusQTy01k67B4z61HyAE.ztrrN0h1nUD8MAFHtYacIvSb3pT8V5O",
+    "role": "user",
+    "fullName": "Demo User 18",
+    "activityLevel": "light",
+    "goal": "maintain",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-06T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514ce84f65a08ff8f522d"
+    },
+    "email": "demo.19@smartfood.local",
+    "passwordHash": "$2b$10$7FusQTy01k67B4z61HyAE.ztrrN0h1nUD8MAFHtYacIvSb3pT8V5O",
+    "role": "user",
+    "fullName": "Demo User 19",
+    "activityLevel": "light",
+    "goal": "maintain",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-05T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-05T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514ce84f65a08ff8f522e"
+    },
+    "email": "demo.20@smartfood.local",
+    "passwordHash": "$2b$10$7FusQTy01k67B4z61HyAE.ztrrN0h1nUD8MAFHtYacIvSb3pT8V5O",
+    "role": "user",
+    "fullName": "Demo User 20",
+    "activityLevel": "light",
+    "goal": "maintain",
+    "isActive": false,
+    "createdAt": {
+      "$date": "2026-11-04T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-04T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b085bb6f9435bded45a3f6b"
+    },
+    "email": "takimhuong2707@gmail.com",
+    "passwordHash": "$2b$10$HHflXgxBdyjeTA/vyvzshuDLN72jctKwaecx4p04fx7qjlah5xlIe",
+    "role": "user",
+    "fullName": "Hương kim",
+    "activityLevel": "light",
+    "goal": "maintain",
+    "isActive": true,
+    "createdAt": {
+      "$date": "2026-11-26T16:17:58.751Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-26T16:17:58.751Z"
+    },
+    "__v": 0
+  }
+]

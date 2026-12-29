@@ -1,0 +1,1298 @@
+[
+  {
+    "_id": {
+      "$oid": "6af82ee20a6b89abc01b750e"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "mealType": "lunch",
+    "eatenAt": {
+      "$date": "2026-11-14T09:50:26.970Z"
+    },
+    "note": "Bánh canh",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 65,
+      "fat": 12,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-14T09:50:26.970Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T09:50:26.970Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6af835580a6b89abc01b751f"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "mealType": "dinner",
+    "eatenAt": {
+      "$date": "2026-11-14T10:18:00.877Z"
+    },
+    "note": "Bánh canh",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 65,
+      "fat": 12,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-14T10:18:00.877Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T10:18:00.877Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6af87e7085daa8a72b93e82c"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "mealType": "snack",
+    "eatenAt": {
+      "$date": "2026-11-14T15:29:52.804Z"
+    },
+    "note": "Bánh canh",
+    "totals": {
+      "kcal": 444,
+      "protein": 19.8,
+      "carb": 64.2,
+      "fat": 11.9,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-14T15:29:52.805Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T15:29:52.805Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6af8824a2c23adab545be056"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "mealType": "snack",
+    "eatenAt": {
+      "$date": "2026-11-14T15:46:18.477Z"
+    },
+    "note": "Bánh chưng",
+    "totals": {
+      "kcal": 228,
+      "protein": 6.8,
+      "carb": 28.9,
+      "fat": 9.9,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-14T15:46:18.480Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T15:46:18.480Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afb254023665833d805a1b5"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "mealType": "snack",
+    "eatenAt": {
+      "$date": "2026-11-16T15:46:08.779Z"
+    },
+    "note": "Cơm tấm",
+    "totals": {
+      "kcal": 740,
+      "protein": 32,
+      "carb": 90,
+      "fat": 28,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-16T15:46:08.780Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-16T15:46:08.780Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdab5ce3a252bc4d0fe691"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "mealType": "dinner",
+    "eatenAt": {
+      "$date": "2026-11-18T13:42:52.953Z"
+    },
+    "note": "Bánh canh",
+    "totals": {
+      "kcal": 444,
+      "protein": 19.8,
+      "carb": 64.2,
+      "fat": 11.9,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-18T13:42:52.953Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T13:42:52.953Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdb0f14e8cb355f62897e8"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "mealType": "snack",
+    "eatenAt": {
+      "$date": "2026-11-18T14:06:41.511Z"
+    },
+    "note": "Cơm tấm",
+    "totals": {
+      "kcal": 740,
+      "protein": 32,
+      "carb": 90,
+      "fat": 28,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-18T14:06:41.512Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T14:06:41.512Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdbff96f3cb5cc3c0737aa"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "mealType": "snack",
+    "eatenAt": {
+      "$date": "2026-11-18T15:10:49.466Z"
+    },
+    "note": "Bánh canh",
+    "totals": {
+      "kcal": 562,
+      "protein": 25,
+      "carb": 81.2,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-18T15:10:49.466Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T15:10:49.466Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6affed07e2a2771850e60b17"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "mealType": "lunch",
+    "eatenAt": {
+      "$date": "2026-11-20T06:47:35.564Z"
+    },
+    "note": "Bánh canh",
+    "totals": {
+      "kcal": 338,
+      "protein": 15,
+      "carb": 48.8,
+      "fat": 9,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-20T06:47:35.565Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T06:47:35.565Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6affed20e2a2771850e60b20"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "mealType": "dinner",
+    "eatenAt": {
+      "$date": "2026-11-20T06:48:00.994Z"
+    },
+    "note": "Cơm tấm",
+    "totals": {
+      "kcal": 925,
+      "protein": 40,
+      "carb": 112.5,
+      "fat": 35,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-20T06:48:00.995Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T06:48:00.995Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6affed32e2a2771850e60b29"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "mealType": "breakfast",
+    "eatenAt": {
+      "$date": "2026-11-20T06:48:18.974Z"
+    },
+    "note": "Bánh cuốn",
+    "totals": {
+      "kcal": 412,
+      "protein": 16.2,
+      "carb": 65,
+      "fat": 10,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-20T06:48:18.975Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T06:48:18.975Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6affed5ce2a2771850e60b3a"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "mealType": "snack",
+    "eatenAt": {
+      "$date": "2026-11-20T06:49:00.990Z"
+    },
+    "note": "Bánh canh",
+    "totals": {
+      "kcal": 562,
+      "protein": 25,
+      "carb": 81.2,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-20T06:49:00.990Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T06:49:00.990Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b04479d07e9c3ca174956d7"
+    },
+    "userId": {
+      "$oid": "6b0446eb07e9c3ca174956ce"
+    },
+    "mealType": "breakfast",
+    "eatenAt": {
+      "$date": "2026-11-23T14:03:09.368Z"
+    },
+    "note": "Bún bò Huế",
+    "totals": {
+      "kcal": 543,
+      "protein": 28.2,
+      "carb": 70.4,
+      "fat": 16.1,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-23T14:03:09.369Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-23T14:03:09.369Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cf84f65a08ff8f5231"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521b"
+    },
+    "mealType": "lunch",
+    "eatenAt": {
+      "$date": "2026-11-24T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:39.020Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:39.020Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cf84f65a08ff8f5235"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521c"
+    },
+    "mealType": "dinner",
+    "eatenAt": {
+      "$date": "2026-11-23T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:39.156Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:39.156Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cf84f65a08ff8f5239"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521d"
+    },
+    "mealType": "lunch",
+    "eatenAt": {
+      "$date": "2026-11-22T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:39.288Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:39.288Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cf84f65a08ff8f523d"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521e"
+    },
+    "mealType": "dinner",
+    "eatenAt": {
+      "$date": "2026-11-21T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:39.420Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:39.420Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cf84f65a08ff8f5241"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521f"
+    },
+    "mealType": "lunch",
+    "eatenAt": {
+      "$date": "2026-11-20T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:39.552Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:39.552Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cf84f65a08ff8f5245"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f5220"
+    },
+    "mealType": "dinner",
+    "eatenAt": {
+      "$date": "2026-11-19T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:39.684Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:39.684Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cf84f65a08ff8f5249"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f5221"
+    },
+    "mealType": "lunch",
+    "eatenAt": {
+      "$date": "2026-11-18T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:39.820Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:39.820Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cf84f65a08ff8f524d"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f5222"
+    },
+    "mealType": "dinner",
+    "eatenAt": {
+      "$date": "2026-11-17T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:39.952Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:39.952Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d084f65a08ff8f5251"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f5223"
+    },
+    "mealType": "lunch",
+    "eatenAt": {
+      "$date": "2026-11-16T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:40.084Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:40.084Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d084f65a08ff8f5255"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f5224"
+    },
+    "mealType": "dinner",
+    "eatenAt": {
+      "$date": "2026-11-15T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:40.216Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:40.216Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d084f65a08ff8f5259"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f5225"
+    },
+    "mealType": "lunch",
+    "eatenAt": {
+      "$date": "2026-11-14T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:40.348Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:40.348Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d084f65a08ff8f525d"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f5226"
+    },
+    "mealType": "dinner",
+    "eatenAt": {
+      "$date": "2026-11-13T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:40.479Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:40.479Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d084f65a08ff8f5261"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f5227"
+    },
+    "mealType": "lunch",
+    "eatenAt": {
+      "$date": "2026-11-12T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:40.612Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:40.612Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d084f65a08ff8f5265"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f5228"
+    },
+    "mealType": "dinner",
+    "eatenAt": {
+      "$date": "2026-11-11T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:40.758Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:40.758Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d084f65a08ff8f5269"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f5229"
+    },
+    "mealType": "lunch",
+    "eatenAt": {
+      "$date": "2026-11-10T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:40.893Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:40.893Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d184f65a08ff8f526d"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f522a"
+    },
+    "mealType": "dinner",
+    "eatenAt": {
+      "$date": "2026-11-09T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:41.030Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:41.030Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d184f65a08ff8f5271"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f522b"
+    },
+    "mealType": "lunch",
+    "eatenAt": {
+      "$date": "2026-11-08T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:41.169Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:41.169Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d184f65a08ff8f5275"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f522c"
+    },
+    "mealType": "dinner",
+    "eatenAt": {
+      "$date": "2026-11-07T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:41.304Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:41.304Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d184f65a08ff8f5279"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f522d"
+    },
+    "mealType": "lunch",
+    "eatenAt": {
+      "$date": "2026-11-06T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:41.440Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:41.440Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d184f65a08ff8f527d"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f522e"
+    },
+    "mealType": "dinner",
+    "eatenAt": {
+      "$date": "2026-11-05T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:41.573Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:41.573Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d184f65a08ff8f5281"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521b"
+    },
+    "mealType": "lunch",
+    "eatenAt": {
+      "$date": "2026-11-04T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:41.718Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:41.718Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d184f65a08ff8f5285"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521c"
+    },
+    "mealType": "dinner",
+    "eatenAt": {
+      "$date": "2026-11-03T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:41.848Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:41.848Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d184f65a08ff8f5289"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521d"
+    },
+    "mealType": "lunch",
+    "eatenAt": {
+      "$date": "2026-11-02T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:41.981Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:41.981Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d284f65a08ff8f528d"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521e"
+    },
+    "mealType": "dinner",
+    "eatenAt": {
+      "$date": "2026-11-01T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:42.112Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:42.112Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d284f65a08ff8f5291"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521f"
+    },
+    "mealType": "lunch",
+    "eatenAt": {
+      "$date": "2026-10-31T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:42.244Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:42.244Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d284f65a08ff8f5295"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f5220"
+    },
+    "mealType": "dinner",
+    "eatenAt": {
+      "$date": "2026-10-30T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:42.376Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:42.376Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d284f65a08ff8f5299"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f5221"
+    },
+    "mealType": "lunch",
+    "eatenAt": {
+      "$date": "2026-10-29T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:42.508Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:42.508Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d284f65a08ff8f529d"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f5222"
+    },
+    "mealType": "dinner",
+    "eatenAt": {
+      "$date": "2026-10-28T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:42.644Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:42.644Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d284f65a08ff8f52a1"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f5223"
+    },
+    "mealType": "lunch",
+    "eatenAt": {
+      "$date": "2026-10-27T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:42.780Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:42.780Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d284f65a08ff8f52a5"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f5224"
+    },
+    "mealType": "dinner",
+    "eatenAt": {
+      "$date": "2026-10-26T04:38:37.252Z"
+    },
+    "note": "[DEMO]",
+    "totals": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-24T04:38:42.912Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:42.912Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b085e27f1f9a200e227013e"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "mealType": "snack",
+    "eatenAt": {
+      "$date": "2026-11-26T16:28:23.340Z"
+    },
+    "note": "Bánh canh",
+    "totals": {
+      "kcal": 444,
+      "protein": 19.8,
+      "carb": 64.2,
+      "fat": 11.9,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-11-26T16:28:23.343Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-26T16:28:23.343Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b098e23834ed6877de9b23d"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "mealType": "breakfast",
+    "eatenAt": {
+      "$date": "2026-11-27T00:35:00Z"
+    },
+    "note": "Bánh cuốn",
+    "totals": {
+      "kcal": 330,
+      "protein": 13,
+      "carb": 52,
+      "fat": 8,
+      "fiber": 2
+    },
+    "createdAt": {
+      "$date": "2026-11-27T14:05:23.203Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T14:05:23.203Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b098e23834ed6877de9b243"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "mealType": "lunch",
+    "eatenAt": {
+      "$date": "2026-11-27T05:15:00Z"
+    },
+    "note": "Phở",
+    "totals": {
+      "kcal": 427,
+      "protein": 24,
+      "carb": 58,
+      "fat": 11,
+      "fiber": 2
+    },
+    "createdAt": {
+      "$date": "2026-11-27T14:05:23.368Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T14:05:23.368Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b098e23834ed6877de9b249"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "mealType": "snack",
+    "eatenAt": {
+      "$date": "2026-11-27T09:10:00Z"
+    },
+    "note": "Gỏi cuốn",
+    "totals": {
+      "kcal": 180,
+      "protein": 10,
+      "carb": 28,
+      "fat": 3,
+      "fiber": 2
+    },
+    "createdAt": {
+      "$date": "2026-11-27T14:05:23.529Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T14:05:23.529Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bb1ed789da394f331c0a"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "mealType": "dinner",
+    "eatenAt": {
+      "$date": "2026-12-17T10:36:14.579Z"
+    },
+    "note": "Bánh cuốn",
+    "totals": {
+      "kcal": 317,
+      "protein": 12.5,
+      "carb": 50,
+      "fat": 7.7,
+      "fiber": 0
+    },
+    "createdAt": {
+      "$date": "2026-12-17T10:36:14.580Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:36:14.580Z"
+    },
+    "__v": 0
+  }
+]

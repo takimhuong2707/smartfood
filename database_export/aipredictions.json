@@ -1,0 +1,5424 @@
+[
+  {
+    "_id": {
+      "$oid": "6af82df20a6b89abc01b7506"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-PortionNet",
+    "top3": [
+      {
+        "classId": "bun_dau_mam_tom",
+        "confidence": 0.9516,
+        "_id": {
+          "$oid": "6af82df20a6b89abc01b7507"
+        }
+      },
+      {
+        "classId": "banh_tet",
+        "confidence": 0.0351,
+        "_id": {
+          "$oid": "6af82df20a6b89abc01b7508"
+        }
+      },
+      {
+        "classId": "nem_chua",
+        "confidence": 0.0058,
+        "_id": {
+          "$oid": "6af82df20a6b89abc01b7509"
+        }
+      }
+    ],
+    "inferenceMs": 763,
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-14T09:46:26.504Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T09:46:26.504Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6af82e950a6b89abc01b750a"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-PortionNet",
+    "top3": [
+      {
+        "classId": "banh_canh",
+        "confidence": 0.8776,
+        "_id": {
+          "$oid": "6af82e950a6b89abc01b750b"
+        }
+      },
+      {
+        "classId": "mi_quang",
+        "confidence": 0.122,
+        "_id": {
+          "$oid": "6af82e950a6b89abc01b750c"
+        }
+      },
+      {
+        "classId": "hu_tieu",
+        "confidence": 0.0002,
+        "_id": {
+          "$oid": "6af82e950a6b89abc01b750d"
+        }
+      }
+    ],
+    "inferenceMs": 214,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-14T09:49:09.270Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T09:50:27.065Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6af834ab0a6b89abc01b7513"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-PortionNet",
+    "top3": [
+      {
+        "classId": "bun_bo_hue",
+        "confidence": 0.5212,
+        "_id": {
+          "$oid": "6af834ab0a6b89abc01b7514"
+        }
+      },
+      {
+        "classId": "bun_rieu",
+        "confidence": 0.4714,
+        "_id": {
+          "$oid": "6af834ab0a6b89abc01b7515"
+        }
+      },
+      {
+        "classId": "bun_mam",
+        "confidence": 0.0048,
+        "_id": {
+          "$oid": "6af834ab0a6b89abc01b7516"
+        }
+      }
+    ],
+    "inferenceMs": 837,
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-14T10:15:07.722Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T10:15:07.722Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6af834fd0a6b89abc01b7517"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-PortionNet",
+    "top3": [
+      {
+        "classId": "banh_beo",
+        "confidence": 0.9999,
+        "_id": {
+          "$oid": "6af834fd0a6b89abc01b7518"
+        }
+      },
+      {
+        "classId": "banh_bot_loc",
+        "confidence": 0.0001,
+        "_id": {
+          "$oid": "6af834fd0a6b89abc01b7519"
+        }
+      },
+      {
+        "classId": "banh_can",
+        "confidence": 0,
+        "_id": {
+          "$oid": "6af834fd0a6b89abc01b751a"
+        }
+      }
+    ],
+    "inferenceMs": 781,
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-14T10:16:29.667Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T10:16:29.667Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6af8352b0a6b89abc01b751b"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-PortionNet",
+    "top3": [
+      {
+        "classId": "banh_canh",
+        "confidence": 0.8513,
+        "_id": {
+          "$oid": "6af8352b0a6b89abc01b751c"
+        }
+      },
+      {
+        "classId": "bun_bo_hue",
+        "confidence": 0.1374,
+        "_id": {
+          "$oid": "6af8352b0a6b89abc01b751d"
+        }
+      },
+      {
+        "classId": "bun_rieu",
+        "confidence": 0.011,
+        "_id": {
+          "$oid": "6af8352b0a6b89abc01b751e"
+        }
+      }
+    ],
+    "inferenceMs": 911,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-14T10:17:15.580Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T10:18:00.975Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6af874c863d717d7e0282451"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-PortionNet",
+    "top3": [
+      {
+        "classId": "banh_canh",
+        "confidence": 0.8768,
+        "_id": {
+          "$oid": "6af874c863d717d7e0282452"
+        }
+      },
+      {
+        "classId": "mi_quang",
+        "confidence": 0.1227,
+        "_id": {
+          "$oid": "6af874c863d717d7e0282453"
+        }
+      },
+      {
+        "classId": "hu_tieu",
+        "confidence": 0.0002,
+        "_id": {
+          "$oid": "6af874c863d717d7e0282454"
+        }
+      }
+    ],
+    "inferenceMs": 2945,
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-14T14:48:40.762Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T14:48:40.762Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6af87e5985daa8a72b93e828"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "top3": [
+      {
+        "classId": "banh_canh",
+        "confidence": 88,
+        "_id": {
+          "$oid": "6af87e5985daa8a72b93e829"
+        }
+      },
+      {
+        "classId": "mi_quang",
+        "confidence": 12,
+        "_id": {
+          "$oid": "6af87e5985daa8a72b93e82a"
+        }
+      },
+      {
+        "classId": "hu_tieu",
+        "confidence": 0,
+        "_id": {
+          "$oid": "6af87e5985daa8a72b93e82b"
+        }
+      }
+    ],
+    "inferenceMs": 2796,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-14T15:29:29.207Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T15:29:52.912Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6af87ea285daa8a72b93e832"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "top3": [
+      {
+        "classId": "banh_canh",
+        "confidence": 88,
+        "_id": {
+          "$oid": "6af87ea285daa8a72b93e833"
+        }
+      },
+      {
+        "classId": "mi_quang",
+        "confidence": 12,
+        "_id": {
+          "$oid": "6af87ea285daa8a72b93e834"
+        }
+      },
+      {
+        "classId": "hu_tieu",
+        "confidence": 0,
+        "_id": {
+          "$oid": "6af87ea285daa8a72b93e835"
+        }
+      }
+    ],
+    "inferenceMs": 138,
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-14T15:30:42.294Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T15:30:42.294Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6af880992c23adab545be03a"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "top3": [
+      {
+        "classId": "banh_cuon",
+        "confidence": 100,
+        "_id": {
+          "$oid": "6af880992c23adab545be03b"
+        }
+      },
+      {
+        "classId": "goi_cuon",
+        "confidence": 0,
+        "_id": {
+          "$oid": "6af880992c23adab545be03c"
+        }
+      },
+      {
+        "classId": "nem_chua",
+        "confidence": 0,
+        "_id": {
+          "$oid": "6af880992c23adab545be03d"
+        }
+      }
+    ],
+    "inferenceMs": 4874,
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-14T15:39:05.443Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T15:39:05.443Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6af880c22c23adab545be03e"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "top3": [
+      {
+        "classId": "hu_tieu",
+        "confidence": 100,
+        "_id": {
+          "$oid": "6af880c22c23adab545be03f"
+        }
+      },
+      {
+        "classId": "banh_canh",
+        "confidence": 0,
+        "_id": {
+          "$oid": "6af880c22c23adab545be040"
+        }
+      },
+      {
+        "classId": "mi_quang",
+        "confidence": 0,
+        "_id": {
+          "$oid": "6af880c22c23adab545be041"
+        }
+      }
+    ],
+    "inferenceMs": 469,
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-14T15:39:46.950Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T15:39:46.950Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6af880d52c23adab545be042"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "top3": [
+      {
+        "classId": "hu_tieu",
+        "confidence": 99,
+        "_id": {
+          "$oid": "6af880d52c23adab545be043"
+        }
+      },
+      {
+        "classId": "bun_rieu",
+        "confidence": 1,
+        "_id": {
+          "$oid": "6af880d52c23adab545be044"
+        }
+      },
+      {
+        "classId": "banh_canh",
+        "confidence": 0,
+        "_id": {
+          "$oid": "6af880d52c23adab545be045"
+        }
+      }
+    ],
+    "inferenceMs": 344,
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-14T15:40:05.213Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T15:40:05.213Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6af881062c23adab545be046"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "top3": [
+      {
+        "classId": "hu_tieu",
+        "confidence": 60,
+        "_id": {
+          "$oid": "6af881062c23adab545be047"
+        }
+      },
+      {
+        "classId": "canh_chua",
+        "confidence": 22,
+        "_id": {
+          "$oid": "6af881062c23adab545be048"
+        }
+      },
+      {
+        "classId": "banh_canh",
+        "confidence": 14,
+        "_id": {
+          "$oid": "6af881062c23adab545be049"
+        }
+      }
+    ],
+    "inferenceMs": 504,
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-14T15:40:54.525Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T15:40:54.525Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6af881c62c23adab545be04a"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "top3": [
+      {
+        "classId": "nem_chua",
+        "confidence": 98,
+        "_id": {
+          "$oid": "6af881c62c23adab545be04b"
+        }
+      },
+      {
+        "classId": "banh_chung",
+        "confidence": 2,
+        "_id": {
+          "$oid": "6af881c62c23adab545be04c"
+        }
+      },
+      {
+        "classId": "xoi_xeo",
+        "confidence": 0,
+        "_id": {
+          "$oid": "6af881c62c23adab545be04d"
+        }
+      }
+    ],
+    "inferenceMs": 354,
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-14T15:44:06.159Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T15:44:06.159Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6af881ee2c23adab545be04e"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "top3": [
+      {
+        "classId": "banh_chung",
+        "confidence": 96,
+        "_id": {
+          "$oid": "6af881ee2c23adab545be04f"
+        }
+      },
+      {
+        "classId": "banh_tet",
+        "confidence": 2,
+        "_id": {
+          "$oid": "6af881ee2c23adab545be050"
+        }
+      },
+      {
+        "classId": "nem_chua",
+        "confidence": 1,
+        "_id": {
+          "$oid": "6af881ee2c23adab545be051"
+        }
+      }
+    ],
+    "inferenceMs": 699,
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-14T15:44:46.559Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T15:44:46.559Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6af882432c23adab545be052"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "top3": [
+      {
+        "classId": "banh_chung",
+        "confidence": 100,
+        "_id": {
+          "$oid": "6af882432c23adab545be053"
+        }
+      },
+      {
+        "classId": "banh_xeo",
+        "confidence": 0,
+        "_id": {
+          "$oid": "6af882432c23adab545be054"
+        }
+      },
+      {
+        "classId": "banh_tet",
+        "confidence": 0,
+        "_id": {
+          "$oid": "6af882432c23adab545be055"
+        }
+      }
+    ],
+    "inferenceMs": 439,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-14T15:46:11.886Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T15:46:18.595Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afb253823665833d805a1b1"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "top3": [
+      {
+        "classId": "com_tam",
+        "confidence": 100,
+        "_id": {
+          "$oid": "6afb253823665833d805a1b2"
+        }
+      },
+      {
+        "classId": "xoi_xeo",
+        "confidence": 0,
+        "_id": {
+          "$oid": "6afb253823665833d805a1b3"
+        }
+      },
+      {
+        "classId": "bun_dau_mam_tom",
+        "confidence": 0,
+        "_id": {
+          "$oid": "6afb253823665833d805a1b4"
+        }
+      }
+    ],
+    "inferenceMs": 3120,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-16T15:46:00.154Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-16T15:46:08.870Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdab4ce3a252bc4d0fe689"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "top3": [
+      {
+        "classId": "banh_cuon",
+        "confidence": 96,
+        "_id": {
+          "$oid": "6afdab4ce3a252bc4d0fe68a"
+        }
+      },
+      {
+        "classId": "goi_cuon",
+        "confidence": 2,
+        "_id": {
+          "$oid": "6afdab4ce3a252bc4d0fe68b"
+        }
+      },
+      {
+        "classId": "banh_bot_loc",
+        "confidence": 0,
+        "_id": {
+          "$oid": "6afdab4ce3a252bc4d0fe68c"
+        }
+      }
+    ],
+    "inferenceMs": 634,
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-18T13:42:36.751Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T13:42:36.751Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdab58e3a252bc4d0fe68d"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "top3": [
+      {
+        "classId": "banh_canh",
+        "confidence": 88,
+        "_id": {
+          "$oid": "6afdab58e3a252bc4d0fe68e"
+        }
+      },
+      {
+        "classId": "mi_quang",
+        "confidence": 12,
+        "_id": {
+          "$oid": "6afdab58e3a252bc4d0fe68f"
+        }
+      },
+      {
+        "classId": "hu_tieu",
+        "confidence": 0,
+        "_id": {
+          "$oid": "6afdab58e3a252bc4d0fe690"
+        }
+      }
+    ],
+    "inferenceMs": 172,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-18T13:42:48.632Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T13:42:53.062Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdb0e14e8cb355f62897e0"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "top3": [
+      {
+        "classId": "nem_chua",
+        "confidence": 37,
+        "_id": {
+          "$oid": "6afdb0e14e8cb355f62897e1"
+        }
+      },
+      {
+        "classId": "banh_chung",
+        "confidence": 7,
+        "_id": {
+          "$oid": "6afdb0e14e8cb355f62897e2"
+        }
+      },
+      {
+        "classId": "banh_duc",
+        "confidence": 7,
+        "_id": {
+          "$oid": "6afdb0e14e8cb355f62897e3"
+        }
+      }
+    ],
+    "inferenceMs": 312,
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-18T14:06:25.899Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T14:06:25.899Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdb0ed4e8cb355f62897e4"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "top3": [
+      {
+        "classId": "com_tam",
+        "confidence": 100,
+        "_id": {
+          "$oid": "6afdb0ed4e8cb355f62897e5"
+        }
+      },
+      {
+        "classId": "xoi_xeo",
+        "confidence": 0,
+        "_id": {
+          "$oid": "6afdb0ed4e8cb355f62897e6"
+        }
+      },
+      {
+        "classId": "bun_dau_mam_tom",
+        "confidence": 0,
+        "_id": {
+          "$oid": "6afdb0ed4e8cb355f62897e7"
+        }
+      }
+    ],
+    "inferenceMs": 485,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-18T14:06:37.495Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T14:06:41.632Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdb1304e8cb355f62897ef"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "top3": [
+      {
+        "classId": "banh_canh",
+        "confidence": 87,
+        "_id": {
+          "$oid": "6afdb1304e8cb355f62897f0"
+        }
+      },
+      {
+        "classId": "pho",
+        "confidence": 4,
+        "_id": {
+          "$oid": "6afdb1304e8cb355f62897f1"
+        }
+      },
+      {
+        "classId": "hu_tieu",
+        "confidence": 3,
+        "_id": {
+          "$oid": "6afdb1304e8cb355f62897f2"
+        }
+      }
+    ],
+    "inferenceMs": 533,
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-18T14:07:44.215Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T14:07:44.215Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdb1304e8cb355f62897f3"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "top3": [
+      {
+        "classId": "banh_canh",
+        "confidence": 87,
+        "_id": {
+          "$oid": "6afdb1304e8cb355f62897f4"
+        }
+      },
+      {
+        "classId": "pho",
+        "confidence": 4,
+        "_id": {
+          "$oid": "6afdb1304e8cb355f62897f5"
+        }
+      },
+      {
+        "classId": "hu_tieu",
+        "confidence": 3,
+        "_id": {
+          "$oid": "6afdb1304e8cb355f62897f6"
+        }
+      }
+    ],
+    "inferenceMs": 480,
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-18T14:07:44.921Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T14:07:44.921Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdbff66f3cb5cc3c0737a6"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "top3": [
+      {
+        "classId": "banh_canh",
+        "confidence": 88,
+        "_id": {
+          "$oid": "6afdbff66f3cb5cc3c0737a7"
+        }
+      },
+      {
+        "classId": "mi_quang",
+        "confidence": 12,
+        "_id": {
+          "$oid": "6afdbff66f3cb5cc3c0737a8"
+        }
+      },
+      {
+        "classId": "hu_tieu",
+        "confidence": 0,
+        "_id": {
+          "$oid": "6afdbff66f3cb5cc3c0737a9"
+        }
+      }
+    ],
+    "inferenceMs": 306,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-18T15:10:46.021Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T15:10:49.572Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6affed02e2a2771850e60b13"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "top3": [
+      {
+        "classId": "banh_canh",
+        "confidence": 88,
+        "_id": {
+          "$oid": "6affed02e2a2771850e60b14"
+        }
+      },
+      {
+        "classId": "mi_quang",
+        "confidence": 12,
+        "_id": {
+          "$oid": "6affed02e2a2771850e60b15"
+        }
+      },
+      {
+        "classId": "hu_tieu",
+        "confidence": 0,
+        "_id": {
+          "$oid": "6affed02e2a2771850e60b16"
+        }
+      }
+    ],
+    "inferenceMs": 402,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-20T06:47:30.807Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T06:47:35.658Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6affed1ce2a2771850e60b1c"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "top3": [
+      {
+        "classId": "com_tam",
+        "confidence": 100,
+        "_id": {
+          "$oid": "6affed1ce2a2771850e60b1d"
+        }
+      },
+      {
+        "classId": "xoi_xeo",
+        "confidence": 0,
+        "_id": {
+          "$oid": "6affed1ce2a2771850e60b1e"
+        }
+      },
+      {
+        "classId": "bun_dau_mam_tom",
+        "confidence": 0,
+        "_id": {
+          "$oid": "6affed1ce2a2771850e60b1f"
+        }
+      }
+    ],
+    "inferenceMs": 393,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-20T06:47:56.747Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T06:48:01.082Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6affed2ee2a2771850e60b25"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "top3": [
+      {
+        "classId": "banh_cuon",
+        "confidence": 97,
+        "_id": {
+          "$oid": "6affed2ee2a2771850e60b26"
+        }
+      },
+      {
+        "classId": "banh_duc",
+        "confidence": 1,
+        "_id": {
+          "$oid": "6affed2ee2a2771850e60b27"
+        }
+      },
+      {
+        "classId": "banh_bot_loc",
+        "confidence": 1,
+        "_id": {
+          "$oid": "6affed2ee2a2771850e60b28"
+        }
+      }
+    ],
+    "inferenceMs": 475,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-20T06:48:14.928Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T06:48:19.062Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6affed3ce2a2771850e60b2e"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "top3": [
+      {
+        "classId": "banh_cuon",
+        "confidence": 96,
+        "_id": {
+          "$oid": "6affed3ce2a2771850e60b2f"
+        }
+      },
+      {
+        "classId": "goi_cuon",
+        "confidence": 2,
+        "_id": {
+          "$oid": "6affed3ce2a2771850e60b30"
+        }
+      },
+      {
+        "classId": "banh_bot_loc",
+        "confidence": 0,
+        "_id": {
+          "$oid": "6affed3ce2a2771850e60b31"
+        }
+      }
+    ],
+    "inferenceMs": 422,
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-20T06:48:28.113Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T06:48:28.113Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6affed49e2a2771850e60b32"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "top3": [
+      {
+        "classId": "banh_cuon",
+        "confidence": 55,
+        "_id": {
+          "$oid": "6affed49e2a2771850e60b33"
+        }
+      },
+      {
+        "classId": "banh_bot_loc",
+        "confidence": 30,
+        "_id": {
+          "$oid": "6affed49e2a2771850e60b34"
+        }
+      },
+      {
+        "classId": "bun_mam",
+        "confidence": 5,
+        "_id": {
+          "$oid": "6affed49e2a2771850e60b35"
+        }
+      }
+    ],
+    "inferenceMs": 410,
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-20T06:48:41.268Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T06:48:41.268Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6affed54e2a2771850e60b36"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "top3": [
+      {
+        "classId": "banh_canh",
+        "confidence": 87,
+        "_id": {
+          "$oid": "6affed54e2a2771850e60b37"
+        }
+      },
+      {
+        "classId": "pho",
+        "confidence": 4,
+        "_id": {
+          "$oid": "6affed54e2a2771850e60b38"
+        }
+      },
+      {
+        "classId": "hu_tieu",
+        "confidence": 3,
+        "_id": {
+          "$oid": "6affed54e2a2771850e60b39"
+        }
+      }
+    ],
+    "inferenceMs": 420,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-20T06:48:52.508Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T06:49:01.077Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0446fe07e9c3ca174956cf"
+    },
+    "userId": {
+      "$oid": "6b0446eb07e9c3ca174956ce"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "top3": [
+      {
+        "classId": "nem_chua",
+        "confidence": 87,
+        "_id": {
+          "$oid": "6b0446fe07e9c3ca174956d0"
+        }
+      },
+      {
+        "classId": "banh_duc",
+        "confidence": 5,
+        "_id": {
+          "$oid": "6b0446fe07e9c3ca174956d1"
+        }
+      },
+      {
+        "classId": "bun_dau_mam_tom",
+        "confidence": 4,
+        "_id": {
+          "$oid": "6b0446fe07e9c3ca174956d2"
+        }
+      }
+    ],
+    "inferenceMs": 1064,
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-23T14:00:30.583Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-23T14:00:30.583Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b04479107e9c3ca174956d3"
+    },
+    "userId": {
+      "$oid": "6b0446eb07e9c3ca174956ce"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "top3": [
+      {
+        "classId": "bun_bo_hue",
+        "confidence": 96,
+        "_id": {
+          "$oid": "6b04479107e9c3ca174956d4"
+        }
+      },
+      {
+        "classId": "pho",
+        "confidence": 4,
+        "_id": {
+          "$oid": "6b04479107e9c3ca174956d5"
+        }
+      },
+      {
+        "classId": "bun_rieu",
+        "confidence": 0,
+        "_id": {
+          "$oid": "6b04479107e9c3ca174956d6"
+        }
+      }
+    ],
+    "inferenceMs": 442,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-23T14:02:57.074Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-23T14:03:09.482Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514ce84f65a08ff8f522f"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521b"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_beo",
+        "confidence": 0.75,
+        "_id": {
+          "$oid": "6b0514ce84f65a08ff8f5230"
+        }
+      }
+    ],
+    "inferenceMs": 120,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-24T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cf84f65a08ff8f5233"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521c"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_bot_loc",
+        "confidence": 0.76,
+        "_id": {
+          "$oid": "6b0514cf84f65a08ff8f5234"
+        }
+      }
+    ],
+    "inferenceMs": 121,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-23T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-23T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cf84f65a08ff8f5237"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521d"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_can",
+        "confidence": 0.77,
+        "_id": {
+          "$oid": "6b0514cf84f65a08ff8f5238"
+        }
+      }
+    ],
+    "inferenceMs": 122,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-22T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-22T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cf84f65a08ff8f523b"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521e"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_canh",
+        "confidence": 0.78,
+        "_id": {
+          "$oid": "6b0514cf84f65a08ff8f523c"
+        }
+      }
+    ],
+    "inferenceMs": 123,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-21T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-21T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cf84f65a08ff8f523f"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521f"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_chung",
+        "confidence": 0.79,
+        "_id": {
+          "$oid": "6b0514cf84f65a08ff8f5240"
+        }
+      }
+    ],
+    "inferenceMs": 124,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-20T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cf84f65a08ff8f5243"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f5220"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_cuon",
+        "confidence": 0.8,
+        "_id": {
+          "$oid": "6b0514cf84f65a08ff8f5244"
+        }
+      }
+    ],
+    "inferenceMs": 125,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-19T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-19T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cf84f65a08ff8f5247"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f5221"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_duc",
+        "confidence": 0.81,
+        "_id": {
+          "$oid": "6b0514cf84f65a08ff8f5248"
+        }
+      }
+    ],
+    "inferenceMs": 126,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-18T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cf84f65a08ff8f524b"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f5222"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_gio",
+        "confidence": 0.8200000000000001,
+        "_id": {
+          "$oid": "6b0514cf84f65a08ff8f524c"
+        }
+      }
+    ],
+    "inferenceMs": 127,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-17T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-17T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d084f65a08ff8f524f"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f5223"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_khot",
+        "confidence": 0.83,
+        "_id": {
+          "$oid": "6b0514d084f65a08ff8f5250"
+        }
+      }
+    ],
+    "inferenceMs": 128,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-16T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-16T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d084f65a08ff8f5253"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f5224"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_mi",
+        "confidence": 0.84,
+        "_id": {
+          "$oid": "6b0514d084f65a08ff8f5254"
+        }
+      }
+    ],
+    "inferenceMs": 129,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-15T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-15T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d084f65a08ff8f5257"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f5225"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_beo",
+        "confidence": 0.85,
+        "_id": {
+          "$oid": "6b0514d084f65a08ff8f5258"
+        }
+      }
+    ],
+    "inferenceMs": 130,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-14T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d084f65a08ff8f525b"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f5226"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_bot_loc",
+        "confidence": 0.86,
+        "_id": {
+          "$oid": "6b0514d084f65a08ff8f525c"
+        }
+      }
+    ],
+    "inferenceMs": 131,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-13T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-13T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d084f65a08ff8f525f"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f5227"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_can",
+        "confidence": 0.87,
+        "_id": {
+          "$oid": "6b0514d084f65a08ff8f5260"
+        }
+      }
+    ],
+    "inferenceMs": 132,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-12T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-12T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d084f65a08ff8f5263"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f5228"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_canh",
+        "confidence": 0.88,
+        "_id": {
+          "$oid": "6b0514d084f65a08ff8f5264"
+        }
+      }
+    ],
+    "inferenceMs": 133,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-11T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-11T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d084f65a08ff8f5267"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f5229"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_chung",
+        "confidence": 0.89,
+        "_id": {
+          "$oid": "6b0514d084f65a08ff8f5268"
+        }
+      }
+    ],
+    "inferenceMs": 134,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-10T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-10T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d084f65a08ff8f526b"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f522a"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_cuon",
+        "confidence": 0.9,
+        "_id": {
+          "$oid": "6b0514d084f65a08ff8f526c"
+        }
+      }
+    ],
+    "inferenceMs": 135,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-09T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-09T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d184f65a08ff8f526f"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f522b"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_duc",
+        "confidence": 0.91,
+        "_id": {
+          "$oid": "6b0514d184f65a08ff8f5270"
+        }
+      }
+    ],
+    "inferenceMs": 136,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-08T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-08T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d184f65a08ff8f5273"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f522c"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_gio",
+        "confidence": 0.92,
+        "_id": {
+          "$oid": "6b0514d184f65a08ff8f5274"
+        }
+      }
+    ],
+    "inferenceMs": 137,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-07T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-07T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d184f65a08ff8f5277"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f522d"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_khot",
+        "confidence": 0.9299999999999999,
+        "_id": {
+          "$oid": "6b0514d184f65a08ff8f5278"
+        }
+      }
+    ],
+    "inferenceMs": 138,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-06T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d184f65a08ff8f527b"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f522e"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_mi",
+        "confidence": 0.94,
+        "_id": {
+          "$oid": "6b0514d184f65a08ff8f527c"
+        }
+      }
+    ],
+    "inferenceMs": 139,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-05T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-05T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d184f65a08ff8f527f"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521b"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_beo",
+        "confidence": 0.75,
+        "_id": {
+          "$oid": "6b0514d184f65a08ff8f5280"
+        }
+      }
+    ],
+    "inferenceMs": 140,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-04T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-04T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d184f65a08ff8f5283"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521c"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_bot_loc",
+        "confidence": 0.76,
+        "_id": {
+          "$oid": "6b0514d184f65a08ff8f5284"
+        }
+      }
+    ],
+    "inferenceMs": 141,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-03T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-03T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d184f65a08ff8f5287"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521d"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_can",
+        "confidence": 0.77,
+        "_id": {
+          "$oid": "6b0514d184f65a08ff8f5288"
+        }
+      }
+    ],
+    "inferenceMs": 142,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-02T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-02T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d284f65a08ff8f528b"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521e"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_canh",
+        "confidence": 0.78,
+        "_id": {
+          "$oid": "6b0514d284f65a08ff8f528c"
+        }
+      }
+    ],
+    "inferenceMs": 143,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-01T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-01T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d284f65a08ff8f528f"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521f"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_chung",
+        "confidence": 0.79,
+        "_id": {
+          "$oid": "6b0514d284f65a08ff8f5290"
+        }
+      }
+    ],
+    "inferenceMs": 144,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-10-31T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-31T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d284f65a08ff8f5293"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f5220"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_cuon",
+        "confidence": 0.8,
+        "_id": {
+          "$oid": "6b0514d284f65a08ff8f5294"
+        }
+      }
+    ],
+    "inferenceMs": 145,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-10-30T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d284f65a08ff8f5297"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f5221"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_duc",
+        "confidence": 0.81,
+        "_id": {
+          "$oid": "6b0514d284f65a08ff8f5298"
+        }
+      }
+    ],
+    "inferenceMs": 146,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-10-29T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-29T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d284f65a08ff8f529b"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f5222"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_gio",
+        "confidence": 0.8200000000000001,
+        "_id": {
+          "$oid": "6b0514d284f65a08ff8f529c"
+        }
+      }
+    ],
+    "inferenceMs": 147,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-10-28T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d284f65a08ff8f529f"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f5223"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_khot",
+        "confidence": 0.83,
+        "_id": {
+          "$oid": "6b0514d284f65a08ff8f52a0"
+        }
+      }
+    ],
+    "inferenceMs": 148,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-10-27T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-27T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d284f65a08ff8f52a3"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f5224"
+    },
+    "modelVersion": "v2-demo",
+    "top3": [
+      {
+        "classId": "banh_mi",
+        "confidence": 0.84,
+        "_id": {
+          "$oid": "6b0514d284f65a08ff8f52a4"
+        }
+      }
+    ],
+    "inferenceMs": 149,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-10-26T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-26T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b085c66f9435bded45a3f6c"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "bowlCount": 1,
+    "detected": false,
+    "top3": [
+      {
+        "classId": "bun_bo_hue",
+        "confidence": 92,
+        "k": 0.94,
+        "grams": 564,
+        "_id": {
+          "$oid": "6b085c66f9435bded45a3f6d"
+        }
+      },
+      {
+        "classId": "bun_rieu",
+        "confidence": 5,
+        "k": 1,
+        "grams": 500,
+        "_id": {
+          "$oid": "6b085c66f9435bded45a3f6e"
+        }
+      },
+      {
+        "classId": "hu_tieu",
+        "confidence": 2,
+        "k": 1,
+        "grams": 500,
+        "_id": {
+          "$oid": "6b085c66f9435bded45a3f6f"
+        }
+      }
+    ],
+    "inferenceMs": 9,
+    "rawAiData": null,
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-26T16:20:54.714Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-26T16:20:54.714Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b085c8cf9435bded45a3f70"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "bowlCount": 1,
+    "detected": false,
+    "top3": [
+      {
+        "classId": "bun_bo_hue",
+        "confidence": 92,
+        "k": 0.94,
+        "grams": 564,
+        "_id": {
+          "$oid": "6b085c8cf9435bded45a3f71"
+        }
+      },
+      {
+        "classId": "bun_rieu",
+        "confidence": 5,
+        "k": 1,
+        "grams": 500,
+        "_id": {
+          "$oid": "6b085c8cf9435bded45a3f72"
+        }
+      },
+      {
+        "classId": "hu_tieu",
+        "confidence": 2,
+        "k": 1,
+        "grams": 500,
+        "_id": {
+          "$oid": "6b085c8cf9435bded45a3f73"
+        }
+      }
+    ],
+    "inferenceMs": 16,
+    "rawAiData": null,
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-26T16:21:32.685Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-26T16:21:32.685Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b085caff9435bded45a3f74"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "bowlCount": 1,
+    "detected": false,
+    "top3": [
+      {
+        "classId": "bun_bo_hue",
+        "confidence": 92,
+        "k": 0.94,
+        "grams": 564,
+        "_id": {
+          "$oid": "6b085caff9435bded45a3f75"
+        }
+      },
+      {
+        "classId": "bun_rieu",
+        "confidence": 5,
+        "k": 1,
+        "grams": 500,
+        "_id": {
+          "$oid": "6b085caff9435bded45a3f76"
+        }
+      },
+      {
+        "classId": "hu_tieu",
+        "confidence": 2,
+        "k": 1,
+        "grams": 500,
+        "_id": {
+          "$oid": "6b085caff9435bded45a3f77"
+        }
+      }
+    ],
+    "inferenceMs": 11,
+    "rawAiData": null,
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-26T16:22:07.780Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-26T16:22:07.780Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b085cc2f9435bded45a3f78"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "bowlCount": 1,
+    "detected": false,
+    "top3": [
+      {
+        "classId": "bun_bo_hue",
+        "confidence": 92,
+        "k": 0.94,
+        "grams": 564,
+        "_id": {
+          "$oid": "6b085cc2f9435bded45a3f79"
+        }
+      },
+      {
+        "classId": "bun_rieu",
+        "confidence": 5,
+        "k": 1,
+        "grams": 500,
+        "_id": {
+          "$oid": "6b085cc2f9435bded45a3f7a"
+        }
+      },
+      {
+        "classId": "hu_tieu",
+        "confidence": 2,
+        "k": 1,
+        "grams": 500,
+        "_id": {
+          "$oid": "6b085cc2f9435bded45a3f7b"
+        }
+      }
+    ],
+    "inferenceMs": 21,
+    "rawAiData": null,
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-26T16:22:26.171Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-26T16:22:26.171Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b085e22f1f9a200e227013a"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "bowlCount": 1,
+    "detected": true,
+    "top3": [
+      {
+        "classId": "banh_canh",
+        "confidence": 88,
+        "k": 0.988,
+        "grams": 444,
+        "_id": {
+          "$oid": "6b085e22f1f9a200e227013b"
+        }
+      },
+      {
+        "classId": "mi_quang",
+        "confidence": 12,
+        "k": 0.994,
+        "grams": 497,
+        "_id": {
+          "$oid": "6b085e22f1f9a200e227013c"
+        }
+      },
+      {
+        "classId": "hu_tieu",
+        "confidence": 0,
+        "k": 0.97,
+        "grams": 485,
+        "_id": {
+          "$oid": "6b085e22f1f9a200e227013d"
+        }
+      }
+    ],
+    "inferenceMs": 382,
+    "rawAiData": {
+      "detected": true,
+      "count": 1,
+      "items": [
+        {
+          "index": 1,
+          "box": [
+            0,
+            0.9,
+            800,
+            800
+          ],
+          "candidates": [
+            {
+              "classId": "banh_canh",
+              "name": "Bánh canh",
+              "confidence": 0.8776,
+              "k": 0.988,
+              "method": "ai",
+              "grams": 444,
+              "nutrition": {
+                "kcal": 444,
+                "protein": 19.8,
+                "carb": 64.2,
+                "fat": 11.9
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 338,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 338,
+                  "protein": 15,
+                  "carb": 48.8,
+                  "fat": 9
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 444,
+                  "kValue": 0.988,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 444,
+                  "protein": 19.8,
+                  "carb": 64.2,
+                  "fat": 11.9
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 562,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 562,
+                  "protein": 25,
+                  "carb": 81.2,
+                  "fat": 15
+                }
+              ]
+            },
+            {
+              "classId": "mi_quang",
+              "name": "Mì Quảng",
+              "confidence": 0.122,
+              "k": 0.994,
+              "method": "ai",
+              "grams": 497,
+              "nutrition": {
+                "kcal": 517,
+                "protein": 27.8,
+                "carb": 64.6,
+                "fat": 15.9
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 375,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 390,
+                  "protein": 21,
+                  "carb": 48.8,
+                  "fat": 12
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 497,
+                  "kValue": 0.994,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 517,
+                  "protein": 27.8,
+                  "carb": 64.6,
+                  "fat": 15.9
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 625,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 650,
+                  "protein": 35,
+                  "carb": 81.2,
+                  "fat": 20
+                }
+              ]
+            },
+            {
+              "classId": "hu_tieu",
+              "name": "Hủ tiếu",
+              "confidence": 0.0002,
+              "k": 0.97,
+              "method": "ai",
+              "grams": 485,
+              "nutrition": {
+                "kcal": 427,
+                "protein": 23.3,
+                "carb": 60.2,
+                "fat": 10.7
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 375,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 330,
+                  "protein": 18,
+                  "carb": 46.5,
+                  "fat": 8.2
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 485,
+                  "kValue": 0.97,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 427,
+                  "protein": 23.3,
+                  "carb": 60.2,
+                  "fat": 10.7
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 625,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 550,
+                  "protein": 30,
+                  "carb": 77.5,
+                  "fat": 13.8
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": {
+        "grams": 444,
+        "kcal": 444,
+        "protein": 19.8,
+        "carb": 64.2,
+        "fat": 11.9
+      },
+      "inferenceMs": 382
+    },
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-26T16:28:18.272Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-26T16:28:23.458Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b085ee0f1f9a200e2270143"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "bowlCount": 3,
+    "detected": true,
+    "top3": [
+      {
+        "classId": "com_tam",
+        "confidence": 100,
+        "k": 1,
+        "grams": 450,
+        "_id": {
+          "$oid": "6b085ee0f1f9a200e2270144"
+        }
+      },
+      {
+        "classId": "xoi_xeo",
+        "confidence": 0,
+        "k": 1.036,
+        "grams": 155,
+        "_id": {
+          "$oid": "6b085ee0f1f9a200e2270145"
+        }
+      },
+      {
+        "classId": "bun_dau_mam_tom",
+        "confidence": 0,
+        "k": 0.991,
+        "grams": 396,
+        "_id": {
+          "$oid": "6b085ee0f1f9a200e2270146"
+        }
+      }
+    ],
+    "inferenceMs": 1507,
+    "rawAiData": {
+      "detected": true,
+      "count": 3,
+      "items": [
+        {
+          "index": 1,
+          "box": [
+            19.2,
+            1686.8,
+            2125.8,
+            3761.2
+          ],
+          "candidates": [
+            {
+              "classId": "com_tam",
+              "name": "Cơm tấm",
+              "confidence": 0.9995,
+              "k": 1,
+              "method": "ai",
+              "grams": 450,
+              "nutrition": {
+                "kcal": 740,
+                "protein": 32,
+                "carb": 90,
+                "fat": 28
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 338,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 555,
+                  "protein": 24,
+                  "carb": 67.5,
+                  "fat": 21
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 450,
+                  "kValue": 1,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 740,
+                  "protein": 32,
+                  "carb": 90,
+                  "fat": 28
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 562,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 925,
+                  "protein": 40,
+                  "carb": 112.5,
+                  "fat": 35
+                }
+              ]
+            },
+            {
+              "classId": "xoi_xeo",
+              "name": "Xôi xéo",
+              "confidence": 0.0002,
+              "k": 1.036,
+              "method": "ai",
+              "grams": 155,
+              "nutrition": {
+                "kcal": 311,
+                "protein": 8.3,
+                "carb": 49.7,
+                "fat": 8.3
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 112,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 225,
+                  "protein": 6,
+                  "carb": 36,
+                  "fat": 6
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 155,
+                  "kValue": 1.036,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 311,
+                  "protein": 8.3,
+                  "carb": 49.7,
+                  "fat": 8.3
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 188,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 375,
+                  "protein": 10,
+                  "carb": 60,
+                  "fat": 10
+                }
+              ]
+            },
+            {
+              "classId": "bun_dau_mam_tom",
+              "name": "Bún đậu mắm tôm",
+              "confidence": 0.0001,
+              "k": 0.991,
+              "method": "ai",
+              "grams": 396,
+              "nutrition": {
+                "kcal": 654,
+                "protein": 24.8,
+                "carb": 64.4,
+                "fat": 32.7
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 300,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 495,
+                  "protein": 18.8,
+                  "carb": 48.8,
+                  "fat": 24.8
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 396,
+                  "kValue": 0.991,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 654,
+                  "protein": 24.8,
+                  "carb": 64.4,
+                  "fat": 32.7
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 500,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 825,
+                  "protein": 31.2,
+                  "carb": 81.2,
+                  "fat": 41.2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "box": [
+            517.4,
+            0,
+            1874.3,
+            539.1
+          ],
+          "candidates": [
+            {
+              "classId": "com_tam",
+              "name": "Cơm tấm",
+              "confidence": 0.9208,
+              "k": 0.986,
+              "method": "ai",
+              "grams": 444,
+              "nutrition": {
+                "kcal": 730,
+                "protein": 31.6,
+                "carb": 88.8,
+                "fat": 27.6
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 338,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 555,
+                  "protein": 24,
+                  "carb": 67.5,
+                  "fat": 21
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 444,
+                  "kValue": 0.986,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 730,
+                  "protein": 31.6,
+                  "carb": 88.8,
+                  "fat": 27.6
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 562,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 925,
+                  "protein": 40,
+                  "carb": 112.5,
+                  "fat": 35
+                }
+              ]
+            },
+            {
+              "classId": "banh_chung",
+              "name": "Bánh chưng",
+              "confidence": 0.048,
+              "k": 0.973,
+              "method": "ai",
+              "grams": 146,
+              "nutrition": {
+                "kcal": 292,
+                "protein": 8.8,
+                "carb": 37,
+                "fat": 12.6
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 112,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 225,
+                  "protein": 6.8,
+                  "carb": 28.5,
+                  "fat": 9.8
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 146,
+                  "kValue": 0.973,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 292,
+                  "protein": 8.8,
+                  "carb": 37,
+                  "fat": 12.6
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 188,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 375,
+                  "protein": 11.2,
+                  "carb": 47.5,
+                  "fat": 16.2
+                }
+              ]
+            },
+            {
+              "classId": "banh_tet",
+              "name": "Bánh tét",
+              "confidence": 0.0074,
+              "k": 0.99,
+              "method": "ai",
+              "grams": 148,
+              "nutrition": {
+                "kcal": 297,
+                "protein": 7.9,
+                "carb": 39.6,
+                "fat": 11.9
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 112,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 225,
+                  "protein": 6,
+                  "carb": 30,
+                  "fat": 9
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 148,
+                  "kValue": 0.99,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 297,
+                  "protein": 7.9,
+                  "carb": 39.6,
+                  "fat": 11.9
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 188,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 375,
+                  "protein": 10,
+                  "carb": 50,
+                  "fat": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "box": [
+            592.9,
+            460.8,
+            1807.8,
+            1407.5
+          ],
+          "candidates": [
+            {
+              "classId": "banh_tet",
+              "name": "Bánh tét",
+              "confidence": 0.9331,
+              "k": 1.016,
+              "method": "ai",
+              "grams": 152,
+              "nutrition": {
+                "kcal": 305,
+                "protein": 8.1,
+                "carb": 40.6,
+                "fat": 12.2
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 112,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 225,
+                  "protein": 6,
+                  "carb": 30,
+                  "fat": 9
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 152,
+                  "kValue": 1.016,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 305,
+                  "protein": 8.1,
+                  "carb": 40.6,
+                  "fat": 12.2
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 188,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 375,
+                  "protein": 10,
+                  "carb": 50,
+                  "fat": 15
+                }
+              ]
+            },
+            {
+              "classId": "nem_chua",
+              "name": "Nem chua",
+              "confidence": 0.0493,
+              "k": 0.975,
+              "method": "ai",
+              "grams": 98,
+              "nutrition": {
+                "kcal": 166,
+                "protein": 16.6,
+                "carb": 7.8,
+                "fat": 7.8
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 75,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 128,
+                  "protein": 12.8,
+                  "carb": 6,
+                  "fat": 6
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 98,
+                  "kValue": 0.975,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 166,
+                  "protein": 16.6,
+                  "carb": 7.8,
+                  "fat": 7.8
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 125,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 212,
+                  "protein": 21.2,
+                  "carb": 10,
+                  "fat": 10
+                }
+              ]
+            },
+            {
+              "classId": "banh_chung",
+              "name": "Bánh chưng",
+              "confidence": 0.0173,
+              "k": 0.996,
+              "method": "ai",
+              "grams": 149,
+              "nutrition": {
+                "kcal": 299,
+                "protein": 9,
+                "carb": 37.9,
+                "fat": 13
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 112,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 225,
+                  "protein": 6.8,
+                  "carb": 28.5,
+                  "fat": 9.8
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 149,
+                  "kValue": 0.996,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 299,
+                  "protein": 9,
+                  "carb": 37.9,
+                  "fat": 13
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 188,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 375,
+                  "protein": 11.2,
+                  "carb": 47.5,
+                  "fat": 16.2
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": {
+        "grams": 1046,
+        "kcal": 1775,
+        "protein": 71.7,
+        "carb": 219.4,
+        "fat": 67.8
+      },
+      "inferenceMs": 1507
+    },
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-26T16:31:28.933Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-26T16:31:28.933Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b085ef5f1f9a200e2270147"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "bowlCount": 2,
+    "detected": true,
+    "top3": [
+      {
+        "classId": "banh_cuon",
+        "confidence": 96,
+        "k": 1.01,
+        "grams": 202,
+        "_id": {
+          "$oid": "6b085ef5f1f9a200e2270148"
+        }
+      },
+      {
+        "classId": "goi_cuon",
+        "confidence": 2,
+        "k": 1.007,
+        "grams": 161,
+        "_id": {
+          "$oid": "6b085ef5f1f9a200e2270149"
+        }
+      },
+      {
+        "classId": "banh_bot_loc",
+        "confidence": 0,
+        "k": 1.047,
+        "grams": 157,
+        "_id": {
+          "$oid": "6b085ef5f1f9a200e227014a"
+        }
+      }
+    ],
+    "inferenceMs": 1538,
+    "rawAiData": {
+      "detected": true,
+      "count": 2,
+      "items": [
+        {
+          "index": 1,
+          "box": [
+            470.8,
+            1700.8,
+            2867.6,
+            3554.2
+          ],
+          "candidates": [
+            {
+              "classId": "banh_cuon",
+              "name": "Bánh cuốn",
+              "confidence": 0.9584,
+              "k": 1.01,
+              "method": "ai",
+              "grams": 202,
+              "nutrition": {
+                "kcal": 333,
+                "protein": 13.1,
+                "carb": 52.5,
+                "fat": 8.1
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 150,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 248,
+                  "protein": 9.8,
+                  "carb": 39,
+                  "fat": 6
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 202,
+                  "kValue": 1.01,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 333,
+                  "protein": 13.1,
+                  "carb": 52.5,
+                  "fat": 8.1
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 250,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 412,
+                  "protein": 16.2,
+                  "carb": 65,
+                  "fat": 10
+                }
+              ]
+            },
+            {
+              "classId": "goi_cuon",
+              "name": "Gỏi cuốn",
+              "confidence": 0.0215,
+              "k": 1.007,
+              "method": "ai",
+              "grams": 161,
+              "nutrition": {
+                "kcal": 181,
+                "protein": 10.1,
+                "carb": 28.2,
+                "fat": 3
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 120,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 135,
+                  "protein": 7.5,
+                  "carb": 21,
+                  "fat": 2.2
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 161,
+                  "kValue": 1.007,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 181,
+                  "protein": 10.1,
+                  "carb": 28.2,
+                  "fat": 3
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 200,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 225,
+                  "protein": 12.5,
+                  "carb": 35,
+                  "fat": 3.8
+                }
+              ]
+            },
+            {
+              "classId": "banh_bot_loc",
+              "name": "Bánh bột lọc",
+              "confidence": 0.0044,
+              "k": 1.047,
+              "method": "ai",
+              "grams": 157,
+              "nutrition": {
+                "kcal": 314,
+                "protein": 12.6,
+                "carb": 47.1,
+                "fat": 8.4
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 112,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 225,
+                  "protein": 9,
+                  "carb": 33.8,
+                  "fat": 6
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 157,
+                  "kValue": 1.047,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 314,
+                  "protein": 12.6,
+                  "carb": 47.1,
+                  "fat": 8.4
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 188,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 375,
+                  "protein": 15,
+                  "carb": 56.2,
+                  "fat": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "box": [
+            378.2,
+            315,
+            2622.1,
+            1854.5
+          ],
+          "candidates": [
+            {
+              "classId": "banh_pia",
+              "name": "Bánh pía",
+              "confidence": 0.9058,
+              "k": 1.105,
+              "method": "ai",
+              "grams": 111,
+              "nutrition": {
+                "kcal": 409,
+                "protein": 5.5,
+                "carb": 55.3,
+                "fat": 18.8
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 75,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 278,
+                  "protein": 3.8,
+                  "carb": 37.5,
+                  "fat": 12.8
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 111,
+                  "kValue": 1.105,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 409,
+                  "protein": 5.5,
+                  "carb": 55.3,
+                  "fat": 18.8
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 125,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 462,
+                  "protein": 6.2,
+                  "carb": 62.5,
+                  "fat": 21.2
+                }
+              ]
+            },
+            {
+              "classId": "banh_gio",
+              "name": "Bánh giò",
+              "confidence": 0.0376,
+              "k": 1.05,
+              "method": "ai",
+              "grams": 158,
+              "nutrition": {
+                "kcal": 284,
+                "protein": 8.4,
+                "carb": 36.8,
+                "fat": 11.6
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 112,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 202,
+                  "protein": 6,
+                  "carb": 26.2,
+                  "fat": 8.2
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 158,
+                  "kValue": 1.05,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 284,
+                  "protein": 8.4,
+                  "carb": 36.8,
+                  "fat": 11.6
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 188,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 338,
+                  "protein": 10,
+                  "carb": 43.8,
+                  "fat": 13.8
+                }
+              ]
+            },
+            {
+              "classId": "banh_duc",
+              "name": "Bánh đúc",
+              "confidence": 0.0198,
+              "k": 1.053,
+              "method": "ai",
+              "grams": 211,
+              "nutrition": {
+                "kcal": 274,
+                "protein": 8.4,
+                "carb": 42.1,
+                "fat": 7.4
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 150,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 195,
+                  "protein": 6,
+                  "carb": 30,
+                  "fat": 5.2
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 211,
+                  "kValue": 1.053,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 274,
+                  "protein": 8.4,
+                  "carb": 42.1,
+                  "fat": 7.4
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 250,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 325,
+                  "protein": 10,
+                  "carb": 50,
+                  "fat": 8.8
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": {
+        "grams": 313,
+        "kcal": 742,
+        "protein": 18.6,
+        "carb": 107.8,
+        "fat": 26.9
+      },
+      "inferenceMs": 1538
+    },
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-26T16:31:49.542Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-26T16:31:49.542Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b097f2a82b4cc0c956cff2b"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "bowlCount": 1,
+    "detected": true,
+    "top3": [
+      {
+        "classId": "bun_bo_hue",
+        "confidence": 100,
+        "k": 1.027,
+        "grams": 616,
+        "_id": {
+          "$oid": "6b097f2a82b4cc0c956cff2c"
+        }
+      },
+      {
+        "classId": "pho",
+        "confidence": 0,
+        "k": 1.052,
+        "grams": 526,
+        "_id": {
+          "$oid": "6b097f2a82b4cc0c956cff2d"
+        }
+      },
+      {
+        "classId": "chao_long",
+        "confidence": 0,
+        "k": 1.001,
+        "grams": 450,
+        "_id": {
+          "$oid": "6b097f2a82b4cc0c956cff2e"
+        }
+      }
+    ],
+    "inferenceMs": 1366,
+    "rawAiData": {
+      "detected": true,
+      "count": 1,
+      "items": [
+        {
+          "index": 1,
+          "box": [
+            72.8,
+            47.3,
+            525.8,
+            367.9
+          ],
+          "candidates": [
+            {
+              "classId": "bun_bo_hue",
+              "name": "Bún bò Huế",
+              "confidence": 0.9994,
+              "k": 1.027,
+              "method": "ai",
+              "grams": 616,
+              "nutrition": {
+                "kcal": 555,
+                "protein": 28.8,
+                "carb": 71.9,
+                "fat": 16.4
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 450,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 405,
+                  "protein": 21,
+                  "carb": 52.5,
+                  "fat": 12
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 616,
+                  "kValue": 1.027,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 555,
+                  "protein": 28.8,
+                  "carb": 71.9,
+                  "fat": 16.4
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 750,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 675,
+                  "protein": 35,
+                  "carb": 87.5,
+                  "fat": 20
+                }
+              ]
+            },
+            {
+              "classId": "pho",
+              "name": "Phở",
+              "confidence": 0.0004,
+              "k": 1.052,
+              "method": "ai",
+              "grams": 526,
+              "nutrition": {
+                "kcal": 463,
+                "protein": 26.3,
+                "carb": 63.1,
+                "fat": 11.6
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 375,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 330,
+                  "protein": 18.8,
+                  "carb": 45,
+                  "fat": 8.2
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 526,
+                  "kValue": 1.052,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 463,
+                  "protein": 26.3,
+                  "carb": 63.1,
+                  "fat": 11.6
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 625,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 550,
+                  "protein": 31.2,
+                  "carb": 75,
+                  "fat": 13.8
+                }
+              ]
+            },
+            {
+              "classId": "chao_long",
+              "name": "Cháo lòng",
+              "confidence": 0.0001,
+              "k": 1.001,
+              "method": "ai",
+              "grams": 450,
+              "nutrition": {
+                "kcal": 380,
+                "protein": 22,
+                "carb": 45,
+                "fat": 12
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 338,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 285,
+                  "protein": 16.5,
+                  "carb": 33.8,
+                  "fat": 9
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 450,
+                  "kValue": 1.001,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 380,
+                  "protein": 22,
+                  "carb": 45,
+                  "fat": 12
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 562,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 475,
+                  "protein": 27.5,
+                  "carb": 56.2,
+                  "fat": 15
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": {
+        "grams": 616,
+        "kcal": 555,
+        "protein": 28.8,
+        "carb": 71.9,
+        "fat": 16.4
+      },
+      "inferenceMs": 1366
+    },
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-27T13:01:30.960Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T13:01:30.960Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b098e23834ed6877de9b239"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "bowlCount": 1,
+    "detected": true,
+    "top3": [
+      {
+        "classId": "banh_cuon",
+        "confidence": 96,
+        "k": 1,
+        "grams": 200,
+        "_id": {
+          "$oid": "6b098e23834ed6877de9b23a"
+        }
+      },
+      {
+        "classId": "hu_tieu",
+        "confidence": 3,
+        "k": 1,
+        "grams": 500,
+        "_id": {
+          "$oid": "6b098e23834ed6877de9b23b"
+        }
+      },
+      {
+        "classId": "bun_rieu",
+        "confidence": 1,
+        "k": 1,
+        "grams": 500,
+        "_id": {
+          "$oid": "6b098e23834ed6877de9b23c"
+        }
+      }
+    ],
+    "inferenceMs": 148,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-27T00:35:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T00:35:00Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b098e23834ed6877de9b23f"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "bowlCount": 1,
+    "detected": true,
+    "top3": [
+      {
+        "classId": "pho",
+        "confidence": 98,
+        "k": 0.97,
+        "grams": 485,
+        "_id": {
+          "$oid": "6b098e23834ed6877de9b240"
+        }
+      },
+      {
+        "classId": "hu_tieu",
+        "confidence": 1,
+        "k": 1,
+        "grams": 500,
+        "_id": {
+          "$oid": "6b098e23834ed6877de9b241"
+        }
+      },
+      {
+        "classId": "bun_rieu",
+        "confidence": 1,
+        "k": 1,
+        "grams": 500,
+        "_id": {
+          "$oid": "6b098e23834ed6877de9b242"
+        }
+      }
+    ],
+    "inferenceMs": 148,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-27T05:15:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T05:15:00Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b098e23834ed6877de9b245"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "bowlCount": 1,
+    "detected": true,
+    "top3": [
+      {
+        "classId": "goi_cuon",
+        "confidence": 94,
+        "k": 1,
+        "grams": 160,
+        "_id": {
+          "$oid": "6b098e23834ed6877de9b246"
+        }
+      },
+      {
+        "classId": "hu_tieu",
+        "confidence": 5,
+        "k": 1,
+        "grams": 500,
+        "_id": {
+          "$oid": "6b098e23834ed6877de9b247"
+        }
+      },
+      {
+        "classId": "bun_rieu",
+        "confidence": 1,
+        "k": 1,
+        "grams": 500,
+        "_id": {
+          "$oid": "6b098e23834ed6877de9b248"
+        }
+      }
+    ],
+    "inferenceMs": 148,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-27T09:10:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T09:10:00Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b098e23834ed6877de9b24b"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "bowlCount": 1,
+    "detected": true,
+    "top3": [
+      {
+        "classId": "bun_bo_hue",
+        "confidence": 64,
+        "k": 0.96,
+        "grams": 576,
+        "_id": {
+          "$oid": "6b098e23834ed6877de9b24c"
+        }
+      },
+      {
+        "classId": "bun_rieu",
+        "confidence": 31,
+        "k": 0.98,
+        "grams": 490,
+        "_id": {
+          "$oid": "6b098e23834ed6877de9b24d"
+        }
+      },
+      {
+        "classId": "bun_mam",
+        "confidence": 5,
+        "k": 1,
+        "grams": 550,
+        "_id": {
+          "$oid": "6b098e23834ed6877de9b24e"
+        }
+      }
+    ],
+    "inferenceMs": 162,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-25T14:05:22.804Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T14:05:22.804Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b098e24834ed6877de9b250"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "bowlCount": 1,
+    "detected": true,
+    "top3": [
+      {
+        "classId": "cao_lau",
+        "confidence": 58,
+        "k": 1.02,
+        "grams": 459,
+        "_id": {
+          "$oid": "6b098e24834ed6877de9b251"
+        }
+      },
+      {
+        "classId": "mi_quang",
+        "confidence": 37,
+        "k": 1.01,
+        "grams": 505,
+        "_id": {
+          "$oid": "6b098e24834ed6877de9b252"
+        }
+      },
+      {
+        "classId": "bun_thit_nuong",
+        "confidence": 5,
+        "k": 1,
+        "grams": 450,
+        "_id": {
+          "$oid": "6b098e24834ed6877de9b253"
+        }
+      }
+    ],
+    "inferenceMs": 154,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-24T14:05:22.804Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T14:05:22.804Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b098e24834ed6877de9b255"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "bowlCount": 1,
+    "detected": true,
+    "top3": [
+      {
+        "classId": "banh_can",
+        "confidence": 66,
+        "k": 0.95,
+        "grams": 143,
+        "_id": {
+          "$oid": "6b098e24834ed6877de9b256"
+        }
+      },
+      {
+        "classId": "banh_khot",
+        "confidence": 29,
+        "k": 0.98,
+        "grams": 176,
+        "_id": {
+          "$oid": "6b098e24834ed6877de9b257"
+        }
+      },
+      {
+        "classId": "banh_beo",
+        "confidence": 5,
+        "k": 1,
+        "grams": 150,
+        "_id": {
+          "$oid": "6b098e24834ed6877de9b258"
+        }
+      }
+    ],
+    "inferenceMs": 149,
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-11-27T09:05:22.804Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T09:05:22.804Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0992e1b9106f3344dccaaf"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "bowlCount": 1,
+    "detected": true,
+    "top3": [
+      {
+        "classId": "bun_bo_hue",
+        "confidence": 100,
+        "k": 1.027,
+        "grams": 616,
+        "_id": {
+          "$oid": "6b0992e1b9106f3344dccab0"
+        }
+      },
+      {
+        "classId": "pho",
+        "confidence": 0,
+        "k": 1.052,
+        "grams": 526,
+        "_id": {
+          "$oid": "6b0992e1b9106f3344dccab1"
+        }
+      },
+      {
+        "classId": "chao_long",
+        "confidence": 0,
+        "k": 1.001,
+        "grams": 450,
+        "_id": {
+          "$oid": "6b0992e1b9106f3344dccab2"
+        }
+      }
+    ],
+    "inferenceMs": 1213,
+    "rawAiData": {
+      "detected": true,
+      "count": 1,
+      "items": [
+        {
+          "index": 1,
+          "box": [
+            72.8,
+            47.3,
+            525.8,
+            367.9
+          ],
+          "candidates": [
+            {
+              "classId": "bun_bo_hue",
+              "name": "Bún bò Huế",
+              "confidence": 0.9994,
+              "k": 1.027,
+              "method": "ai",
+              "grams": 616,
+              "nutrition": {
+                "kcal": 555,
+                "protein": 28.8,
+                "carb": 71.9,
+                "fat": 16.4
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 450,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 405,
+                  "protein": 21,
+                  "carb": 52.5,
+                  "fat": 12
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 616,
+                  "kValue": 1.027,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 555,
+                  "protein": 28.8,
+                  "carb": 71.9,
+                  "fat": 16.4
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 750,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 675,
+                  "protein": 35,
+                  "carb": 87.5,
+                  "fat": 20
+                }
+              ]
+            },
+            {
+              "classId": "pho",
+              "name": "Phở",
+              "confidence": 0.0004,
+              "k": 1.052,
+              "method": "ai",
+              "grams": 526,
+              "nutrition": {
+                "kcal": 463,
+                "protein": 26.3,
+                "carb": 63.1,
+                "fat": 11.6
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 375,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 330,
+                  "protein": 18.8,
+                  "carb": 45,
+                  "fat": 8.2
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 526,
+                  "kValue": 1.052,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 463,
+                  "protein": 26.3,
+                  "carb": 63.1,
+                  "fat": 11.6
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 625,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 550,
+                  "protein": 31.2,
+                  "carb": 75,
+                  "fat": 13.8
+                }
+              ]
+            },
+            {
+              "classId": "chao_long",
+              "name": "Cháo lòng",
+              "confidence": 0.0001,
+              "k": 1.001,
+              "method": "ai",
+              "grams": 450,
+              "nutrition": {
+                "kcal": 380,
+                "protein": 22,
+                "carb": 45,
+                "fat": 12
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 338,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 285,
+                  "protein": 16.5,
+                  "carb": 33.8,
+                  "fat": 9
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 450,
+                  "kValue": 1.001,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 380,
+                  "protein": 22,
+                  "carb": 45,
+                  "fat": 12
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 562,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 475,
+                  "protein": 27.5,
+                  "carb": 56.2,
+                  "fat": 15
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": {
+        "grams": 616,
+        "kcal": 555,
+        "protein": 28.8,
+        "carb": 71.9,
+        "fat": 16.4
+      },
+      "inferenceMs": 1213
+    },
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-27T14:25:37.397Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T14:25:37.397Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23baefd789da394f331c02"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "bowlCount": 3,
+    "detected": true,
+    "top3": [
+      {
+        "classId": "canh_chua",
+        "confidence": 48,
+        "k": 0.979,
+        "grams": 343,
+        "_id": {
+          "$oid": "6b23baefd789da394f331c03"
+        }
+      },
+      {
+        "classId": "banh_canh",
+        "confidence": 21,
+        "k": 0.994,
+        "grams": 447,
+        "_id": {
+          "$oid": "6b23baefd789da394f331c04"
+        }
+      },
+      {
+        "classId": "pho",
+        "confidence": 13,
+        "k": 0.981,
+        "grams": 490,
+        "_id": {
+          "$oid": "6b23baefd789da394f331c05"
+        }
+      }
+    ],
+    "inferenceMs": 637,
+    "rawAiData": {
+      "detected": true,
+      "count": 3,
+      "items": [
+        {
+          "index": 1,
+          "box": [
+            2.2,
+            1426.8,
+            1910.4,
+            3464.8
+          ],
+          "candidates": [
+            {
+              "classId": "canh_chua",
+              "name": "Canh chua",
+              "confidence": 0.4763,
+              "k": 0.979,
+              "method": "ai",
+              "grams": 343,
+              "nutrition": {
+                "kcal": 147,
+                "protein": 13.7,
+                "carb": 13.7,
+                "fat": 3.9
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 262,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 112,
+                  "protein": 10.5,
+                  "carb": 10.5,
+                  "fat": 3
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 343,
+                  "kValue": 0.979,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 147,
+                  "protein": 13.7,
+                  "carb": 13.7,
+                  "fat": 3.9
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 438,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 188,
+                  "protein": 17.5,
+                  "carb": 17.5,
+                  "fat": 5
+                }
+              ]
+            },
+            {
+              "classId": "banh_canh",
+              "name": "Bánh canh",
+              "confidence": 0.2118,
+              "k": 0.994,
+              "method": "ai",
+              "grams": 447,
+              "nutrition": {
+                "kcal": 447,
+                "protein": 19.9,
+                "carb": 64.6,
+                "fat": 11.9
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 338,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 338,
+                  "protein": 15,
+                  "carb": 48.8,
+                  "fat": 9
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 447,
+                  "kValue": 0.994,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 447,
+                  "protein": 19.9,
+                  "carb": 64.6,
+                  "fat": 11.9
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 562,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 562,
+                  "protein": 25,
+                  "carb": 81.2,
+                  "fat": 15
+                }
+              ]
+            },
+            {
+              "classId": "pho",
+              "name": "Phở",
+              "confidence": 0.1293,
+              "k": 0.981,
+              "method": "ai",
+              "grams": 490,
+              "nutrition": {
+                "kcal": 432,
+                "protein": 24.5,
+                "carb": 58.9,
+                "fat": 10.8
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 375,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 330,
+                  "protein": 18.8,
+                  "carb": 45,
+                  "fat": 8.2
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 490,
+                  "kValue": 0.981,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 432,
+                  "protein": 24.5,
+                  "carb": 58.9,
+                  "fat": 10.8
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 625,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 550,
+                  "protein": 31.2,
+                  "carb": 75,
+                  "fat": 13.8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "box": [
+            139.4,
+            154.1,
+            1760.3,
+            1402.7
+          ],
+          "candidates": [
+            {
+              "classId": "canh_chua",
+              "name": "Canh chua",
+              "confidence": 0.9982,
+              "k": 1.056,
+              "method": "ai",
+              "grams": 370,
+              "nutrition": {
+                "kcal": 158,
+                "protein": 14.8,
+                "carb": 14.8,
+                "fat": 4.2
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 262,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 112,
+                  "protein": 10.5,
+                  "carb": 10.5,
+                  "fat": 3
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 370,
+                  "kValue": 1.056,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 158,
+                  "protein": 14.8,
+                  "carb": 14.8,
+                  "fat": 4.2
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 438,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 188,
+                  "protein": 17.5,
+                  "carb": 17.5,
+                  "fat": 5
+                }
+              ]
+            },
+            {
+              "classId": "bun_bo_hue",
+              "name": "Bún bò Huế",
+              "confidence": 0.0013,
+              "k": 1.02,
+              "method": "ai",
+              "grams": 612,
+              "nutrition": {
+                "kcal": 551,
+                "protein": 28.6,
+                "carb": 71.4,
+                "fat": 16.3
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 450,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 405,
+                  "protein": 21,
+                  "carb": 52.5,
+                  "fat": 12
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 612,
+                  "kValue": 1.02,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 551,
+                  "protein": 28.6,
+                  "carb": 71.4,
+                  "fat": 16.3
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 750,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 675,
+                  "protein": 35,
+                  "carb": 87.5,
+                  "fat": 20
+                }
+              ]
+            },
+            {
+              "classId": "banh_canh",
+              "name": "Bánh canh",
+              "confidence": 0.0003,
+              "k": 1.062,
+              "method": "ai",
+              "grams": 478,
+              "nutrition": {
+                "kcal": 478,
+                "protein": 21.2,
+                "carb": 69,
+                "fat": 12.7
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 338,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 338,
+                  "protein": 15,
+                  "carb": 48.8,
+                  "fat": 9
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 478,
+                  "kValue": 1.062,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 478,
+                  "protein": 21.2,
+                  "carb": 69,
+                  "fat": 12.7
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 562,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 562,
+                  "protein": 25,
+                  "carb": 81.2,
+                  "fat": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "box": [
+            1602.7,
+            639.2,
+            3013.7,
+            1717.2
+          ],
+          "candidates": [
+            {
+              "classId": "banh_khot",
+              "name": "Bánh khọt",
+              "confidence": 0.2989,
+              "k": 0.915,
+              "method": "ai",
+              "grams": 165,
+              "nutrition": {
+                "kcal": 320,
+                "protein": 11,
+                "carb": 34.8,
+                "fat": 15.6
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 135,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 262,
+                  "protein": 9,
+                  "carb": 28.5,
+                  "fat": 12.8
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 165,
+                  "kValue": 0.915,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 320,
+                  "protein": 11,
+                  "carb": 34.8,
+                  "fat": 15.6
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 225,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 438,
+                  "protein": 15,
+                  "carb": 47.5,
+                  "fat": 21.2
+                }
+              ]
+            },
+            {
+              "classId": "xoi_xeo",
+              "name": "Xôi xéo",
+              "confidence": 0.2726,
+              "k": 0.925,
+              "method": "ai",
+              "grams": 139,
+              "nutrition": {
+                "kcal": 277,
+                "protein": 7.4,
+                "carb": 44.4,
+                "fat": 7.4
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 112,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 225,
+                  "protein": 6,
+                  "carb": 36,
+                  "fat": 6
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 139,
+                  "kValue": 0.925,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 277,
+                  "protein": 7.4,
+                  "carb": 44.4,
+                  "fat": 7.4
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 188,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 375,
+                  "protein": 10,
+                  "carb": 60,
+                  "fat": 10
+                }
+              ]
+            },
+            {
+              "classId": "banh_trang_nuong",
+              "name": "Bánh tráng nướng",
+              "confidence": 0.2651,
+              "k": 0.91,
+              "method": "ai",
+              "grams": 91,
+              "nutrition": {
+                "kcal": 218,
+                "protein": 7.3,
+                "carb": 27.3,
+                "fat": 9.1
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 75,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 180,
+                  "protein": 6,
+                  "carb": 22.5,
+                  "fat": 7.5
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 91,
+                  "kValue": 0.91,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 218,
+                  "protein": 7.3,
+                  "carb": 27.3,
+                  "fat": 9.1
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 125,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 300,
+                  "protein": 10,
+                  "carb": 37.5,
+                  "fat": 12.5
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": {
+        "grams": 878,
+        "kcal": 625,
+        "protein": 39.5,
+        "carb": 63.3,
+        "fat": 23.7
+      },
+      "inferenceMs": 637
+    },
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-12-17T10:35:27.689Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:35:27.689Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bb0ed789da394f331c06"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "bowlCount": 2,
+    "detected": true,
+    "top3": [
+      {
+        "classId": "banh_cuon",
+        "confidence": 76,
+        "k": 0.961,
+        "grams": 192,
+        "_id": {
+          "$oid": "6b23bb0ed789da394f331c07"
+        }
+      },
+      {
+        "classId": "bun_thit_nuong",
+        "confidence": 20,
+        "k": 0.992,
+        "grams": 446,
+        "_id": {
+          "$oid": "6b23bb0ed789da394f331c08"
+        }
+      },
+      {
+        "classId": "chao_long",
+        "confidence": 2,
+        "k": 0.947,
+        "grams": 426,
+        "_id": {
+          "$oid": "6b23bb0ed789da394f331c09"
+        }
+      }
+    ],
+    "inferenceMs": 349,
+    "rawAiData": {
+      "detected": true,
+      "count": 2,
+      "items": [
+        {
+          "index": 1,
+          "box": [
+            1028.2,
+            1489.2,
+            3019,
+            3414.2
+          ],
+          "candidates": [
+            {
+              "classId": "banh_cuon",
+              "name": "Bánh cuốn",
+              "confidence": 0.7551,
+              "k": 0.961,
+              "method": "ai",
+              "grams": 192,
+              "nutrition": {
+                "kcal": 317,
+                "protein": 12.5,
+                "carb": 50,
+                "fat": 7.7
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 150,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 248,
+                  "protein": 9.8,
+                  "carb": 39,
+                  "fat": 6
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 192,
+                  "kValue": 0.961,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 317,
+                  "protein": 12.5,
+                  "carb": 50,
+                  "fat": 7.7
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 250,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 412,
+                  "protein": 16.2,
+                  "carb": 65,
+                  "fat": 10
+                }
+              ]
+            },
+            {
+              "classId": "bun_thit_nuong",
+              "name": "Bún thịt nướng",
+              "confidence": 0.1958,
+              "k": 0.992,
+              "method": "ai",
+              "grams": 446,
+              "nutrition": {
+                "kcal": 595,
+                "protein": 24.8,
+                "carb": 74.4,
+                "fat": 21.8
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 338,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 450,
+                  "protein": 18.8,
+                  "carb": 56.2,
+                  "fat": 16.5
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 446,
+                  "kValue": 0.992,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 595,
+                  "protein": 24.8,
+                  "carb": 74.4,
+                  "fat": 21.8
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 562,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 750,
+                  "protein": 31.2,
+                  "carb": 93.8,
+                  "fat": 27.5
+                }
+              ]
+            },
+            {
+              "classId": "chao_long",
+              "name": "Cháo lòng",
+              "confidence": 0.0156,
+              "k": 0.947,
+              "method": "ai",
+              "grams": 426,
+              "nutrition": {
+                "kcal": 360,
+                "protein": 20.8,
+                "carb": 42.6,
+                "fat": 11.4
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 338,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 285,
+                  "protein": 16.5,
+                  "carb": 33.8,
+                  "fat": 9
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 426,
+                  "kValue": 0.947,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 360,
+                  "protein": 20.8,
+                  "carb": 42.6,
+                  "fat": 11.4
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 562,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 475,
+                  "protein": 27.5,
+                  "carb": 56.2,
+                  "fat": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "box": [
+            1059.7,
+            214.5,
+            2651.5,
+            1460.2
+          ],
+          "candidates": [
+            {
+              "classId": "banh_cuon",
+              "name": "Bánh cuốn",
+              "confidence": 0.9916,
+              "k": 0.983,
+              "method": "ai",
+              "grams": 197,
+              "nutrition": {
+                "kcal": 325,
+                "protein": 12.8,
+                "carb": 51.1,
+                "fat": 7.9
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 150,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 248,
+                  "protein": 9.8,
+                  "carb": 39,
+                  "fat": 6
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 197,
+                  "kValue": 0.983,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 325,
+                  "protein": 12.8,
+                  "carb": 51.1,
+                  "fat": 7.9
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 250,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 412,
+                  "protein": 16.2,
+                  "carb": 65,
+                  "fat": 10
+                }
+              ]
+            },
+            {
+              "classId": "banh_canh",
+              "name": "Bánh canh",
+              "confidence": 0.0025,
+              "k": 1.014,
+              "method": "ai",
+              "grams": 456,
+              "nutrition": {
+                "kcal": 456,
+                "protein": 20.3,
+                "carb": 65.9,
+                "fat": 12.2
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 338,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 338,
+                  "protein": 15,
+                  "carb": 48.8,
+                  "fat": 9
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 456,
+                  "kValue": 1.014,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 456,
+                  "protein": 20.3,
+                  "carb": 65.9,
+                  "fat": 12.2
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 562,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 562,
+                  "protein": 25,
+                  "carb": 81.2,
+                  "fat": 15
+                }
+              ]
+            },
+            {
+              "classId": "hu_tieu",
+              "name": "Hủ tiếu",
+              "confidence": 0.0022,
+              "k": 1.009,
+              "method": "ai",
+              "grams": 504,
+              "nutrition": {
+                "kcal": 444,
+                "protein": 24.2,
+                "carb": 62.5,
+                "fat": 11.1
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 375,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 330,
+                  "protein": 18,
+                  "carb": 46.5,
+                  "fat": 8.2
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 504,
+                  "kValue": 1.009,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 444,
+                  "protein": 24.2,
+                  "carb": 62.5,
+                  "fat": 11.1
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 625,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 550,
+                  "protein": 30,
+                  "carb": 77.5,
+                  "fat": 13.8
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": {
+        "grams": 389,
+        "kcal": 642,
+        "protein": 25.3,
+        "carb": 101.1,
+        "fat": 15.6
+      },
+      "inferenceMs": 349
+    },
+    "status": "confirmed",
+    "createdAt": {
+      "$date": "2026-12-17T10:35:58.537Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:36:14.700Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b248f01d4095de024d77301"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "bowlCount": 1,
+    "detected": true,
+    "top3": [
+      {
+        "classId": "banh_canh",
+        "confidence": 95,
+        "k": 1.029,
+        "grams": 463,
+        "_id": {
+          "$oid": "6b248f01d4095de024d77302"
+        }
+      },
+      {
+        "classId": "canh_chua",
+        "confidence": 2,
+        "k": 1.01,
+        "grams": 354,
+        "_id": {
+          "$oid": "6b248f01d4095de024d77303"
+        }
+      },
+      {
+        "classId": "bun_bo_hue",
+        "confidence": 1,
+        "k": 1.001,
+        "grams": 601,
+        "_id": {
+          "$oid": "6b248f01d4095de024d77304"
+        }
+      }
+    ],
+    "inferenceMs": 1116,
+    "rawAiData": {
+      "detected": true,
+      "count": 1,
+      "items": [
+        {
+          "index": 1,
+          "box": [
+            74.1,
+            1.1,
+            600,
+            399.6
+          ],
+          "candidates": [
+            {
+              "classId": "banh_canh",
+              "name": "Bánh canh",
+              "confidence": 0.9545,
+              "k": 1.029,
+              "method": "ai",
+              "grams": 463,
+              "nutrition": {
+                "kcal": 463,
+                "protein": 20.6,
+                "carb": 66.9,
+                "fat": 12.3
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 338,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 338,
+                  "protein": 15,
+                  "carb": 48.8,
+                  "fat": 9
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 463,
+                  "kValue": 1.029,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 463,
+                  "protein": 20.6,
+                  "carb": 66.9,
+                  "fat": 12.3
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 562,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 562,
+                  "protein": 25,
+                  "carb": 81.2,
+                  "fat": 15
+                }
+              ]
+            },
+            {
+              "classId": "canh_chua",
+              "name": "Canh chua",
+              "confidence": 0.0216,
+              "k": 1.01,
+              "method": "ai",
+              "grams": 354,
+              "nutrition": {
+                "kcal": 152,
+                "protein": 14.1,
+                "carb": 14.1,
+                "fat": 4
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 262,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 112,
+                  "protein": 10.5,
+                  "carb": 10.5,
+                  "fat": 3
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 354,
+                  "kValue": 1.01,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 152,
+                  "protein": 14.1,
+                  "carb": 14.1,
+                  "fat": 4
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 438,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 188,
+                  "protein": 17.5,
+                  "carb": 17.5,
+                  "fat": 5
+                }
+              ]
+            },
+            {
+              "classId": "bun_bo_hue",
+              "name": "Bún bò Huế",
+              "confidence": 0.0128,
+              "k": 1.001,
+              "method": "ai",
+              "grams": 601,
+              "nutrition": {
+                "kcal": 541,
+                "protein": 28,
+                "carb": 70.1,
+                "fat": 16
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 450,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 405,
+                  "protein": 21,
+                  "carb": 52.5,
+                  "fat": 12
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 601,
+                  "kValue": 1.001,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 541,
+                  "protein": 28,
+                  "carb": 70.1,
+                  "fat": 16
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 750,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 675,
+                  "protein": 35,
+                  "carb": 87.5,
+                  "fat": 20
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": {
+        "grams": 463,
+        "kcal": 463,
+        "protein": 20.6,
+        "carb": 66.9,
+        "fat": 12.3
+      },
+      "inferenceMs": 1116
+    },
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-12-18T01:40:17.795Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-18T01:40:17.795Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b24a551b2d2f15c5ba059ba"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "modelVersion": "YOLOv8-Detector(Model 1) + FoodCls-30(Model 2) + PortionNet-EffB0(Model 3)",
+    "bowlCount": 1,
+    "detected": true,
+    "top3": [
+      {
+        "classId": "banh_canh",
+        "confidence": 95,
+        "k": 1.029,
+        "grams": 463,
+        "_id": {
+          "$oid": "6b24a551b2d2f15c5ba059bb"
+        }
+      },
+      {
+        "classId": "canh_chua",
+        "confidence": 2,
+        "k": 1.01,
+        "grams": 354,
+        "_id": {
+          "$oid": "6b24a551b2d2f15c5ba059bc"
+        }
+      },
+      {
+        "classId": "bun_bo_hue",
+        "confidence": 1,
+        "k": 1.001,
+        "grams": 601,
+        "_id": {
+          "$oid": "6b24a551b2d2f15c5ba059bd"
+        }
+      }
+    ],
+    "inferenceMs": 824,
+    "rawAiData": {
+      "detected": true,
+      "count": 1,
+      "items": [
+        {
+          "index": 1,
+          "box": [
+            74.1,
+            1.1,
+            600,
+            399.6
+          ],
+          "candidates": [
+            {
+              "classId": "banh_canh",
+              "name": "Bánh canh",
+              "confidence": 0.9545,
+              "k": 1.029,
+              "method": "ai",
+              "grams": 463,
+              "nutrition": {
+                "kcal": 463,
+                "protein": 20.6,
+                "carb": 66.9,
+                "fat": 12.3
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 338,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 338,
+                  "protein": 15,
+                  "carb": 48.8,
+                  "fat": 9
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 463,
+                  "kValue": 1.029,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 463,
+                  "protein": 20.6,
+                  "carb": 66.9,
+                  "fat": 12.3
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 562,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 562,
+                  "protein": 25,
+                  "carb": 81.2,
+                  "fat": 15
+                }
+              ]
+            },
+            {
+              "classId": "canh_chua",
+              "name": "Canh chua",
+              "confidence": 0.0216,
+              "k": 1.01,
+              "method": "ai",
+              "grams": 354,
+              "nutrition": {
+                "kcal": 152,
+                "protein": 14.1,
+                "carb": 14.1,
+                "fat": 4
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 262,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 112,
+                  "protein": 10.5,
+                  "carb": 10.5,
+                  "fat": 3
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 354,
+                  "kValue": 1.01,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 152,
+                  "protein": 14.1,
+                  "carb": 14.1,
+                  "fat": 4
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 438,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 188,
+                  "protein": 17.5,
+                  "carb": 17.5,
+                  "fat": 5
+                }
+              ]
+            },
+            {
+              "classId": "bun_bo_hue",
+              "name": "Bún bò Huế",
+              "confidence": 0.0128,
+              "k": 1.001,
+              "method": "ai",
+              "grams": 601,
+              "nutrition": {
+                "kcal": 541,
+                "protein": 28,
+                "carb": 70.1,
+                "fat": 16
+              },
+              "portionOptions": [
+                {
+                  "label": "Nhỏ",
+                  "grams": 450,
+                  "kValue": 0.75,
+                  "isAiEstimated": false,
+                  "kcal": 405,
+                  "protein": 21,
+                  "carb": 52.5,
+                  "fat": 12
+                },
+                {
+                  "label": "Vừa",
+                  "grams": 601,
+                  "kValue": 1.001,
+                  "isDefault": true,
+                  "isAiEstimated": true,
+                  "kcal": 541,
+                  "protein": 28,
+                  "carb": 70.1,
+                  "fat": 16
+                },
+                {
+                  "label": "Lớn",
+                  "grams": 750,
+                  "kValue": 1.25,
+                  "isAiEstimated": false,
+                  "kcal": 675,
+                  "protein": 35,
+                  "carb": 87.5,
+                  "fat": 20
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "total": {
+        "grams": 463,
+        "kcal": 463,
+        "protein": 20.6,
+        "carb": 66.9,
+        "fat": 12.3
+      },
+      "inferenceMs": 824
+    },
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-12-18T03:15:29.499Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-18T03:15:29.499Z"
+    },
+    "__v": 0
+  }
+]

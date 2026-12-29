@@ -1,0 +1,46 @@
+[
+  {
+    "_id": {
+      "$oid": "6b098e24834ed6877de9b25b"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "type": "meal",
+    "basedOn": {
+      "totalKcal": 427,
+      "targetKcal": 1350
+    },
+    "content": "Tô Phở bò buổi trưa (485g - 427 kcal) cung cấp 24g đạm rất hợp lý cho hoạt động buổi chiều.",
+    "llmModel": "Qwen2.5-3B-Instruct-LoRA-RAG",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-27T14:05:24.357Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T14:05:24.357Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b098e24834ed6877de9b25a"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "type": "daily",
+    "basedOn": {
+      "totalKcal": 937,
+      "targetKcal": 1350
+    },
+    "content": "Hôm nay bạn đã nạp 937/1.350 kcal (còn 413 kcal). Bữa tối nên ưu tiên Canh chua cá hoặc Đậu hũ sốt cà chua ăn kèm nửa chén cơm để đủ đạm mà không vượt mục tiêu giảm cân.",
+    "llmModel": "Qwen2.5-3B-Instruct-LoRA-RAG",
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-27T14:05:24.357Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T14:05:24.357Z"
+    }
+  }
+]

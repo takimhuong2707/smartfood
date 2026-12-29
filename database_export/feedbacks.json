@@ -1,0 +1,111 @@
+[
+  {
+    "_id": {
+      "$oid": "6b085f10f1f9a200e227014b"
+    },
+    "predictionId": {
+      "$oid": "6b085ef5f1f9a200e2270147"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "predictedClass": "banh_cuon",
+    "correctFoodId": {
+      "$oid": "6af82dee0a6b89abc01b74ea"
+    },
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-26T16:32:16.565Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-26T16:32:16.565Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b098e23834ed6877de9b24f"
+    },
+    "predictionId": {
+      "$oid": "6b098e23834ed6877de9b24b"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "predictedClass": "bun_bo_hue",
+    "correctFoodId": {
+      "$oid": "6af82dee0a6b89abc01b74d2"
+    },
+    "comment": "Tô bún riêu cua chụp dưới đèn vàng nên AI nhầm nước dùng sang bún bò Huế.",
+    "status": "resolved",
+    "adminNote": "Đã xác nhận ảnh thiếu sáng ấm màu, đưa vào tập dữ liệu bổ sung cho lớp bun_rieu.",
+    "handledBy": {
+      "$oid": "6b050c39484bbc0e7fad4205"
+    },
+    "handledAt": {
+      "$date": "2026-11-26T14:05:22.804Z"
+    },
+    "createdAt": {
+      "$date": "2026-11-27T14:05:23.991Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T14:05:23.991Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b098e24834ed6877de9b254"
+    },
+    "predictionId": {
+      "$oid": "6b098e24834ed6877de9b250"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "predictedClass": "cao_lau",
+    "correctFoodId": {
+      "$oid": "6af82dee0a6b89abc01b74f6"
+    },
+    "comment": "Mì Quảng gà không có bánh đa trên mặt nên bị đoán thành Cao lầu.",
+    "status": "resolved",
+    "adminNote": "Đã duyệt và gắn nhãn chuẩn mi_quang phục vụ xuất CSV fine-tune.",
+    "handledBy": {
+      "$oid": "6b050c39484bbc0e7fad4205"
+    },
+    "handledAt": {
+      "$date": "2026-11-25T14:05:22.804Z"
+    },
+    "createdAt": {
+      "$date": "2026-11-27T14:05:24.102Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T14:05:24.102Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b098e24834ed6877de9b259"
+    },
+    "predictionId": {
+      "$oid": "6b098e24834ed6877de9b255"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "predictedClass": "banh_can",
+    "correctFoodId": {
+      "$oid": "6af82dee0a6b89abc01b74ae"
+    },
+    "comment": "Đĩa bánh khọt Vũng Tàu có tôm đỏ và cốt dừa nhưng góc chụp xa giống bánh căn.",
+    "status": "pending",
+    "createdAt": {
+      "$date": "2026-11-27T14:05:24.255Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T14:05:24.255Z"
+    },
+    "__v": 0
+  }
+]

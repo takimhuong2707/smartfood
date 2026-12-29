@@ -1,0 +1,394 @@
+[
+  {
+    "_id": {
+      "$oid": "6af7e3e42e19f7636c5b1081"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "heightCm": 156,
+    "weightKg": 47,
+    "recordedAt": {
+      "$date": "2026-11-14T04:30:28.713Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6af7e3fc2e19f7636c5b1082"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "heightCm": 156,
+    "weightKg": 47,
+    "recordedAt": {
+      "$date": "2026-11-14T04:30:52.605Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6af87e8885daa8a72b93e831"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "heightCm": 156,
+    "weightKg": 47,
+    "recordedAt": {
+      "$date": "2026-11-14T15:30:16.803Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdb1034e8cb355f62897ed"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "heightCm": 156,
+    "weightKg": 47,
+    "recordedAt": {
+      "$date": "2026-11-18T14:06:59.407Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdb11a4e8cb355f62897ee"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "heightCm": 156,
+    "weightKg": 47,
+    "recordedAt": {
+      "$date": "2026-11-18T14:07:22.393Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdb5531a19dcccd8cb9033"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "heightCm": 156,
+    "weightKg": 47,
+    "recordedAt": {
+      "$date": "2026-11-18T14:25:23.754Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdb5d31a19dcccd8cb9034"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "heightCm": 156,
+    "weightKg": 47,
+    "recordedAt": {
+      "$date": "2026-11-18T14:27:31.485Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdb5d91a19dcccd8cb9035"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "heightCm": 156,
+    "weightKg": 47,
+    "recordedAt": {
+      "$date": "2026-11-18T14:27:37.912Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdb5dd1a19dcccd8cb9036"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "heightCm": 156,
+    "weightKg": 47,
+    "recordedAt": {
+      "$date": "2026-11-18T14:27:41.200Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdb5df1a19dcccd8cb9037"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "heightCm": 156,
+    "weightKg": 47,
+    "recordedAt": {
+      "$date": "2026-11-18T14:27:43.846Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdb5e21a19dcccd8cb9038"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "heightCm": 156,
+    "weightKg": 47,
+    "recordedAt": {
+      "$date": "2026-11-18T14:27:46.315Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdb5e41a19dcccd8cb9039"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "heightCm": 156,
+    "weightKg": 47,
+    "recordedAt": {
+      "$date": "2026-11-18T14:27:48.787Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdb5e61a19dcccd8cb903a"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "heightCm": 156,
+    "weightKg": 47,
+    "recordedAt": {
+      "$date": "2026-11-18T14:27:50.242Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdb5fc1a19dcccd8cb903b"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "heightCm": 156,
+    "weightKg": 47,
+    "recordedAt": {
+      "$date": "2026-11-18T14:28:12.536Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdb6051a19dcccd8cb903c"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "heightCm": 156,
+    "weightKg": 47,
+    "recordedAt": {
+      "$date": "2026-11-18T14:28:21.548Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdb6121a19dcccd8cb903d"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "heightCm": 156,
+    "weightKg": 47,
+    "recordedAt": {
+      "$date": "2026-11-18T14:28:34.891Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6affee15e2a2771850e60b3f"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "heightCm": 156,
+    "weightKg": 47,
+    "recordedAt": {
+      "$date": "2026-11-20T06:52:05.074Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0447bc07e9c3ca174956dc"
+    },
+    "userId": {
+      "$oid": "6b0446eb07e9c3ca174956ce"
+    },
+    "heightCm": 150,
+    "weightKg": 40,
+    "recordedAt": {
+      "$date": "2026-11-23T14:03:40.508Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b044d1c4e6c32285fac7516"
+    },
+    "userId": {
+      "$oid": "6b0446eb07e9c3ca174956ce"
+    },
+    "heightCm": 150,
+    "weightKg": 40,
+    "recordedAt": {
+      "$date": "2026-11-23T14:26:36.718Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b044e544e6c32285fac7517"
+    },
+    "userId": {
+      "$oid": "6b0446eb07e9c3ca174956ce"
+    },
+    "heightCm": 150,
+    "weightKg": 40,
+    "recordedAt": {
+      "$date": "2026-11-23T14:31:48.951Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b085b31f9435bded45a3f67"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "heightCm": 156,
+    "weightKg": 47,
+    "recordedAt": {
+      "$date": "2026-11-26T16:15:45.663Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b085b35f9435bded45a3f68"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "heightCm": 156,
+    "weightKg": 47,
+    "recordedAt": {
+      "$date": "2026-11-26T16:15:49.681Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b085b37f9435bded45a3f69"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "heightCm": 156,
+    "weightKg": 47,
+    "recordedAt": {
+      "$date": "2026-11-26T16:15:51.670Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b085b3cf9435bded45a3f6a"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "heightCm": 156,
+    "weightKg": 47,
+    "recordedAt": {
+      "$date": "2026-11-26T16:15:56.043Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bba8d789da394f331c15"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "heightCm": 156,
+    "weightKg": 47,
+    "recordedAt": {
+      "$date": "2026-12-17T10:38:32.220Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bc15d789da394f331c20"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "heightCm": 156,
+    "weightKg": 47,
+    "recordedAt": {
+      "$date": "2026-12-17T10:40:21.138Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bc72d789da394f331c27"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "heightCm": 156,
+    "weightKg": 47,
+    "recordedAt": {
+      "$date": "2026-12-17T10:41:54.175Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bcced789da394f331c2c"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "heightCm": 156,
+    "weightKg": 46,
+    "recordedAt": {
+      "$date": "2026-12-17T10:43:26.068Z"
+    },
+    "__v": 0
+  }
+]

@@ -1,0 +1,1625 @@
+[
+  {
+    "_id": {
+      "$oid": "6af82ee30a6b89abc01b750f"
+    },
+    "mealId": {
+      "$oid": "6af82ee20a6b89abc01b750e"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b749a"
+    },
+    "foodName": "Bánh canh",
+    "predictionId": {
+      "$oid": "6af82e950a6b89abc01b750a"
+    },
+    "imageUrl": "file:///var/mobile/Containers/Data/Application/646DA797-35C0-4E21-A790-2ABF79D0134F/Library/Caches/ImagePicker/2009DB96-2419-4DCC-8DFC-736F77B94928.jpg",
+    "portionLabel": "Vừa 450g",
+    "portionGrams": 450,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 65,
+      "fat": 12
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-14T09:50:27.020Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T09:50:27.020Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6af835580a6b89abc01b7520"
+    },
+    "mealId": {
+      "$oid": "6af835580a6b89abc01b751f"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b749a"
+    },
+    "foodName": "Bánh canh",
+    "predictionId": {
+      "$oid": "6af8352b0a6b89abc01b751b"
+    },
+    "imageUrl": "file:///var/mobile/Containers/Data/Application/646DA797-35C0-4E21-A790-2ABF79D0134F/Library/Caches/ExponentExperienceData/@anonymous/frontend-e4309b89-2668-41fc-aba1-4f144fcfe004/Camera/F803958A-B7B8-453B-BE17-1242C24099EB.jpg",
+    "portionLabel": "Vừa 450g",
+    "portionGrams": 450,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 65,
+      "fat": 12
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-14T10:18:00.926Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T10:18:00.926Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6af87e7085daa8a72b93e82d"
+    },
+    "mealId": {
+      "$oid": "6af87e7085daa8a72b93e82c"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b749a"
+    },
+    "foodName": "Bánh canh",
+    "predictionId": {
+      "$oid": "6af87e5985daa8a72b93e828"
+    },
+    "imageUrl": "file:///var/mobile/Containers/Data/Application/646DA797-35C0-4E21-A790-2ABF79D0134F/Library/Caches/ImagePicker/B08DD4C4-971B-46AD-9D9A-E413D3D4B3BC.jpg",
+    "portionLabel": "Vừa 444g",
+    "portionGrams": 444,
+    "nutrition": {
+      "kcal": 444,
+      "protein": 19.8,
+      "carb": 64.2,
+      "fat": 11.9
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-14T15:29:52.858Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T15:29:52.858Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6af8824a2c23adab545be057"
+    },
+    "mealId": {
+      "$oid": "6af8824a2c23adab545be056"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b749e"
+    },
+    "foodName": "Bánh chưng",
+    "predictionId": {
+      "$oid": "6af882432c23adab545be052"
+    },
+    "imageUrl": "file:///var/mobile/Containers/Data/Application/646DA797-35C0-4E21-A790-2ABF79D0134F/Library/Caches/ExponentExperienceData/@anonymous/frontend-e4309b89-2668-41fc-aba1-4f144fcfe004/Camera/D54957A5-4570-416C-9C2B-020B2F93E0BC.jpg",
+    "portionLabel": "Vừa 114g",
+    "portionGrams": 114,
+    "nutrition": {
+      "kcal": 228,
+      "protein": 6.8,
+      "carb": 28.9,
+      "fat": 9.9
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-14T15:46:18.543Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T15:46:18.543Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afb254023665833d805a1b6"
+    },
+    "mealId": {
+      "$oid": "6afb254023665833d805a1b5"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b74ea"
+    },
+    "foodName": "Cơm tấm",
+    "predictionId": {
+      "$oid": "6afb253823665833d805a1b1"
+    },
+    "imageUrl": "file:///var/mobile/Containers/Data/Application/646DA797-35C0-4E21-A790-2ABF79D0134F/Library/Caches/ImagePicker/271A39DA-0AF4-4102-A776-7A6CF8314B01.heic",
+    "portionLabel": "Vừa 450g",
+    "portionGrams": 450,
+    "nutrition": {
+      "kcal": 740,
+      "protein": 32,
+      "carb": 90,
+      "fat": 28
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-16T15:46:08.825Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-16T15:46:08.825Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdab5de3a252bc4d0fe692"
+    },
+    "mealId": {
+      "$oid": "6afdab5ce3a252bc4d0fe691"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b749a"
+    },
+    "foodName": "Bánh canh",
+    "predictionId": {
+      "$oid": "6afdab58e3a252bc4d0fe68d"
+    },
+    "imageUrl": "file:///var/mobile/Containers/Data/Application/646DA797-35C0-4E21-A790-2ABF79D0134F/Library/Caches/ImagePicker/E687AB25-BCB8-4C21-917F-4207D31EDD80.jpg",
+    "portionLabel": "Vừa 444g",
+    "portionGrams": 444,
+    "nutrition": {
+      "kcal": 444,
+      "protein": 19.8,
+      "carb": 64.2,
+      "fat": 11.9
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-18T13:42:53.008Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T13:42:53.008Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdb0f14e8cb355f62897e9"
+    },
+    "mealId": {
+      "$oid": "6afdb0f14e8cb355f62897e8"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b74ea"
+    },
+    "foodName": "Cơm tấm",
+    "predictionId": {
+      "$oid": "6afdb0ed4e8cb355f62897e4"
+    },
+    "imageUrl": "file:///var/mobile/Containers/Data/Application/646DA797-35C0-4E21-A790-2ABF79D0134F/Library/Caches/ImagePicker/D390020A-6AB1-4CD5-B4CF-E8BDEE5EE279.heic",
+    "portionLabel": "Vừa 450g",
+    "portionGrams": 450,
+    "nutrition": {
+      "kcal": 740,
+      "protein": 32,
+      "carb": 90,
+      "fat": 28
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-18T14:06:41.575Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T14:06:41.575Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6afdbff96f3cb5cc3c0737ab"
+    },
+    "mealId": {
+      "$oid": "6afdbff96f3cb5cc3c0737aa"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b749a"
+    },
+    "foodName": "Bánh canh",
+    "predictionId": {
+      "$oid": "6afdbff66f3cb5cc3c0737a6"
+    },
+    "imageUrl": "file:///var/mobile/Containers/Data/Application/646DA797-35C0-4E21-A790-2ABF79D0134F/Library/Caches/ImagePicker/0B217CA1-E89E-4860-B139-A4AB3FED16D3.jpg",
+    "portionLabel": "Lớn 562g",
+    "portionGrams": 562,
+    "nutrition": {
+      "kcal": 562,
+      "protein": 25,
+      "carb": 81.2,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-18T15:10:49.521Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T15:10:49.521Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6affed07e2a2771850e60b18"
+    },
+    "mealId": {
+      "$oid": "6affed07e2a2771850e60b17"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b749a"
+    },
+    "foodName": "Bánh canh",
+    "predictionId": {
+      "$oid": "6affed02e2a2771850e60b13"
+    },
+    "imageUrl": "file:///var/mobile/Containers/Data/Application/646DA797-35C0-4E21-A790-2ABF79D0134F/Library/Caches/ImagePicker/3D2A5DBB-02D2-4EB7-AD21-48528D07760D.jpg",
+    "portionLabel": "Nhỏ 338g",
+    "portionGrams": 338,
+    "nutrition": {
+      "kcal": 338,
+      "protein": 15,
+      "carb": 48.8,
+      "fat": 9
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-20T06:47:35.610Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T06:47:35.610Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6affed21e2a2771850e60b21"
+    },
+    "mealId": {
+      "$oid": "6affed20e2a2771850e60b20"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b74ea"
+    },
+    "foodName": "Cơm tấm",
+    "predictionId": {
+      "$oid": "6affed1ce2a2771850e60b1c"
+    },
+    "imageUrl": "file:///var/mobile/Containers/Data/Application/646DA797-35C0-4E21-A790-2ABF79D0134F/Library/Caches/ImagePicker/274081EA-A7F5-4FD1-8C60-4123632D7C4A.heic",
+    "portionLabel": "Lớn 562g",
+    "portionGrams": 562,
+    "nutrition": {
+      "kcal": 925,
+      "protein": 40,
+      "carb": 112.5,
+      "fat": 35
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-20T06:48:01.039Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T06:48:01.039Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6affed33e2a2771850e60b2a"
+    },
+    "mealId": {
+      "$oid": "6affed32e2a2771850e60b29"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b74a2"
+    },
+    "foodName": "Bánh cuốn",
+    "predictionId": {
+      "$oid": "6affed2ee2a2771850e60b25"
+    },
+    "imageUrl": "file:///var/mobile/Containers/Data/Application/646DA797-35C0-4E21-A790-2ABF79D0134F/Library/Caches/ImagePicker/C997A22D-E5D7-4620-BCD9-C7725ACF119A.heic",
+    "portionLabel": "Lớn 250g",
+    "portionGrams": 250,
+    "nutrition": {
+      "kcal": 412,
+      "protein": 16.2,
+      "carb": 65,
+      "fat": 10
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-20T06:48:19.018Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T06:48:19.018Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6affed5de2a2771850e60b3b"
+    },
+    "mealId": {
+      "$oid": "6affed5ce2a2771850e60b3a"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b749a"
+    },
+    "foodName": "Bánh canh",
+    "predictionId": {
+      "$oid": "6affed54e2a2771850e60b36"
+    },
+    "imageUrl": "file:///var/mobile/Containers/Data/Application/646DA797-35C0-4E21-A790-2ABF79D0134F/Library/Caches/ImagePicker/BBC9600D-C2CD-4C2A-83E7-AB78A999D6D0.heic",
+    "portionLabel": "Lớn 562g",
+    "portionGrams": 562,
+    "nutrition": {
+      "kcal": 562,
+      "protein": 25,
+      "carb": 81.2,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-20T06:49:01.034Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T06:49:01.034Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b04479d07e9c3ca174956d8"
+    },
+    "mealId": {
+      "$oid": "6b04479d07e9c3ca174956d7"
+    },
+    "userId": {
+      "$oid": "6b0446eb07e9c3ca174956ce"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b74c6"
+    },
+    "foodName": "Bún bò Huế",
+    "predictionId": {
+      "$oid": "6b04479107e9c3ca174956d3"
+    },
+    "imageUrl": "file:///data/user/0/host.exp.exponent/cache/ExperienceData/%2540anonymous%252Ffrontend-82e09618-08cb-4380-9452-42e4629a89bd/Camera/f55e6711-7a79-4845-9d74-c0b6c17dd3a9.jpg",
+    "portionLabel": "Vừa 604g",
+    "portionGrams": 604,
+    "nutrition": {
+      "kcal": 543,
+      "protein": 28.2,
+      "carb": 70.4,
+      "fat": 16.1
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-23T14:03:09.423Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-23T14:03:09.423Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cf84f65a08ff8f5232"
+    },
+    "mealId": {
+      "$oid": "6b0514cf84f65a08ff8f5231"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521b"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b748e"
+    },
+    "foodName": "Bánh bèo",
+    "predictionId": {
+      "$oid": "6b0514ce84f65a08ff8f522f"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": true,
+    "createdAt": {
+      "$date": "2026-11-24T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cf84f65a08ff8f5236"
+    },
+    "mealId": {
+      "$oid": "6b0514cf84f65a08ff8f5235"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521c"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b7492"
+    },
+    "foodName": "Bánh bột lọc",
+    "predictionId": {
+      "$oid": "6b0514cf84f65a08ff8f5233"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-23T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-23T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cf84f65a08ff8f523a"
+    },
+    "mealId": {
+      "$oid": "6b0514cf84f65a08ff8f5239"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521d"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b7496"
+    },
+    "foodName": "Bánh căn",
+    "predictionId": {
+      "$oid": "6b0514cf84f65a08ff8f5237"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-22T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-22T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cf84f65a08ff8f523e"
+    },
+    "mealId": {
+      "$oid": "6b0514cf84f65a08ff8f523d"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521e"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b749a"
+    },
+    "foodName": "Bánh canh",
+    "predictionId": {
+      "$oid": "6b0514cf84f65a08ff8f523b"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-21T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-21T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cf84f65a08ff8f5242"
+    },
+    "mealId": {
+      "$oid": "6b0514cf84f65a08ff8f5241"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521f"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b749e"
+    },
+    "foodName": "Bánh chưng",
+    "predictionId": {
+      "$oid": "6b0514cf84f65a08ff8f523f"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-20T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-20T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cf84f65a08ff8f5246"
+    },
+    "mealId": {
+      "$oid": "6b0514cf84f65a08ff8f5245"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f5220"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b74a2"
+    },
+    "foodName": "Bánh cuốn",
+    "predictionId": {
+      "$oid": "6b0514cf84f65a08ff8f5243"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": true,
+    "createdAt": {
+      "$date": "2026-11-19T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-19T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cf84f65a08ff8f524a"
+    },
+    "mealId": {
+      "$oid": "6b0514cf84f65a08ff8f5249"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f5221"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b74a6"
+    },
+    "foodName": "Bánh đúc",
+    "predictionId": {
+      "$oid": "6b0514cf84f65a08ff8f5247"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-18T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-18T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514cf84f65a08ff8f524e"
+    },
+    "mealId": {
+      "$oid": "6b0514cf84f65a08ff8f524d"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f5222"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b74aa"
+    },
+    "foodName": "Bánh giò",
+    "predictionId": {
+      "$oid": "6b0514cf84f65a08ff8f524b"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-17T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-17T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d084f65a08ff8f5252"
+    },
+    "mealId": {
+      "$oid": "6b0514d084f65a08ff8f5251"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f5223"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b74ae"
+    },
+    "foodName": "Bánh khọt",
+    "predictionId": {
+      "$oid": "6b0514d084f65a08ff8f524f"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-16T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-16T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d084f65a08ff8f5256"
+    },
+    "mealId": {
+      "$oid": "6b0514d084f65a08ff8f5255"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f5224"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b74b2"
+    },
+    "foodName": "Bánh mì",
+    "predictionId": {
+      "$oid": "6b0514d084f65a08ff8f5253"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-15T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-15T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d084f65a08ff8f525a"
+    },
+    "mealId": {
+      "$oid": "6b0514d084f65a08ff8f5259"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f5225"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b748e"
+    },
+    "foodName": "Bánh bèo",
+    "predictionId": {
+      "$oid": "6b0514d084f65a08ff8f5257"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": true,
+    "createdAt": {
+      "$date": "2026-11-14T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-14T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d084f65a08ff8f525e"
+    },
+    "mealId": {
+      "$oid": "6b0514d084f65a08ff8f525d"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f5226"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b7492"
+    },
+    "foodName": "Bánh bột lọc",
+    "predictionId": {
+      "$oid": "6b0514d084f65a08ff8f525b"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-13T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-13T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d084f65a08ff8f5262"
+    },
+    "mealId": {
+      "$oid": "6b0514d084f65a08ff8f5261"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f5227"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b7496"
+    },
+    "foodName": "Bánh căn",
+    "predictionId": {
+      "$oid": "6b0514d084f65a08ff8f525f"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-12T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-12T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d084f65a08ff8f5266"
+    },
+    "mealId": {
+      "$oid": "6b0514d084f65a08ff8f5265"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f5228"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b749a"
+    },
+    "foodName": "Bánh canh",
+    "predictionId": {
+      "$oid": "6b0514d084f65a08ff8f5263"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-11T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-11T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d084f65a08ff8f526a"
+    },
+    "mealId": {
+      "$oid": "6b0514d084f65a08ff8f5269"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f5229"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b749e"
+    },
+    "foodName": "Bánh chưng",
+    "predictionId": {
+      "$oid": "6b0514d084f65a08ff8f5267"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-10T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-10T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d184f65a08ff8f526e"
+    },
+    "mealId": {
+      "$oid": "6b0514d184f65a08ff8f526d"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f522a"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b74a2"
+    },
+    "foodName": "Bánh cuốn",
+    "predictionId": {
+      "$oid": "6b0514d084f65a08ff8f526b"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": true,
+    "createdAt": {
+      "$date": "2026-11-09T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-09T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d184f65a08ff8f5272"
+    },
+    "mealId": {
+      "$oid": "6b0514d184f65a08ff8f5271"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f522b"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b74a6"
+    },
+    "foodName": "Bánh đúc",
+    "predictionId": {
+      "$oid": "6b0514d184f65a08ff8f526f"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-08T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-08T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d184f65a08ff8f5276"
+    },
+    "mealId": {
+      "$oid": "6b0514d184f65a08ff8f5275"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f522c"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b74aa"
+    },
+    "foodName": "Bánh giò",
+    "predictionId": {
+      "$oid": "6b0514d184f65a08ff8f5273"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-07T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-07T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d184f65a08ff8f527a"
+    },
+    "mealId": {
+      "$oid": "6b0514d184f65a08ff8f5279"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f522d"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b74ae"
+    },
+    "foodName": "Bánh khọt",
+    "predictionId": {
+      "$oid": "6b0514d184f65a08ff8f5277"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-06T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d184f65a08ff8f527e"
+    },
+    "mealId": {
+      "$oid": "6b0514d184f65a08ff8f527d"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f522e"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b74b2"
+    },
+    "foodName": "Bánh mì",
+    "predictionId": {
+      "$oid": "6b0514d184f65a08ff8f527b"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-05T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-05T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d184f65a08ff8f5282"
+    },
+    "mealId": {
+      "$oid": "6b0514d184f65a08ff8f5281"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521b"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b748e"
+    },
+    "foodName": "Bánh bèo",
+    "predictionId": {
+      "$oid": "6b0514d184f65a08ff8f527f"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": true,
+    "createdAt": {
+      "$date": "2026-11-04T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-04T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d184f65a08ff8f5286"
+    },
+    "mealId": {
+      "$oid": "6b0514d184f65a08ff8f5285"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521c"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b7492"
+    },
+    "foodName": "Bánh bột lọc",
+    "predictionId": {
+      "$oid": "6b0514d184f65a08ff8f5283"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-03T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-03T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d284f65a08ff8f528a"
+    },
+    "mealId": {
+      "$oid": "6b0514d184f65a08ff8f5289"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521d"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b7496"
+    },
+    "foodName": "Bánh căn",
+    "predictionId": {
+      "$oid": "6b0514d184f65a08ff8f5287"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-02T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-02T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d284f65a08ff8f528e"
+    },
+    "mealId": {
+      "$oid": "6b0514d284f65a08ff8f528d"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521e"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b749a"
+    },
+    "foodName": "Bánh canh",
+    "predictionId": {
+      "$oid": "6b0514d284f65a08ff8f528b"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-01T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-01T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d284f65a08ff8f5292"
+    },
+    "mealId": {
+      "$oid": "6b0514d284f65a08ff8f5291"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f521f"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b749e"
+    },
+    "foodName": "Bánh chưng",
+    "predictionId": {
+      "$oid": "6b0514d284f65a08ff8f528f"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-10-31T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-31T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d284f65a08ff8f5296"
+    },
+    "mealId": {
+      "$oid": "6b0514d284f65a08ff8f5295"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f5220"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b74a2"
+    },
+    "foodName": "Bánh cuốn",
+    "predictionId": {
+      "$oid": "6b0514d284f65a08ff8f5293"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": true,
+    "createdAt": {
+      "$date": "2026-10-30T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-30T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d284f65a08ff8f529a"
+    },
+    "mealId": {
+      "$oid": "6b0514d284f65a08ff8f5299"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f5221"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b74a6"
+    },
+    "foodName": "Bánh đúc",
+    "predictionId": {
+      "$oid": "6b0514d284f65a08ff8f5297"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-10-29T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-29T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d284f65a08ff8f529e"
+    },
+    "mealId": {
+      "$oid": "6b0514d284f65a08ff8f529d"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f5222"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b74aa"
+    },
+    "foodName": "Bánh giò",
+    "predictionId": {
+      "$oid": "6b0514d284f65a08ff8f529b"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-10-28T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-28T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d284f65a08ff8f52a2"
+    },
+    "mealId": {
+      "$oid": "6b0514d284f65a08ff8f52a1"
+    },
+    "userId": {
+      "$oid": "6b0514cd84f65a08ff8f5223"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b74ae"
+    },
+    "foodName": "Bánh khọt",
+    "predictionId": {
+      "$oid": "6b0514d284f65a08ff8f529f"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-10-27T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-27T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0514d284f65a08ff8f52a6"
+    },
+    "mealId": {
+      "$oid": "6b0514d284f65a08ff8f52a5"
+    },
+    "userId": {
+      "$oid": "6b0514ce84f65a08ff8f5224"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b74b2"
+    },
+    "foodName": "Bánh mì",
+    "predictionId": {
+      "$oid": "6b0514d284f65a08ff8f52a3"
+    },
+    "portionGrams": 300,
+    "nutrition": {
+      "kcal": 450,
+      "protein": 20,
+      "carb": 50,
+      "fat": 15
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-10-26T04:38:37.252Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-26T04:38:37.252Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b085e27f1f9a200e227013f"
+    },
+    "mealId": {
+      "$oid": "6b085e27f1f9a200e227013e"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b749a"
+    },
+    "foodName": "Bánh canh",
+    "predictionId": {
+      "$oid": "6b085e22f1f9a200e227013a"
+    },
+    "imageUrl": "file:///var/mobile/Containers/Data/Application/646DA797-35C0-4E21-A790-2ABF79D0134F/Library/Caches/ImagePicker/73168A8F-8AE6-470D-8E32-D667829E5A51.jpg",
+    "portionLabel": "Vừa 444g",
+    "portionGrams": 444,
+    "nutrition": {
+      "kcal": 444,
+      "protein": 19.8,
+      "carb": 64.2,
+      "fat": 11.9
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-26T16:28:23.401Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-26T16:28:23.401Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b098e23834ed6877de9b23e"
+    },
+    "mealId": {
+      "$oid": "6b098e23834ed6877de9b23d"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b74a2"
+    },
+    "foodName": "Bánh cuốn",
+    "predictionId": {
+      "$oid": "6b098e23834ed6877de9b239"
+    },
+    "imageUrl": "/food-images/banh-cuon.jpg",
+    "portionLabel": "Vừa 200g",
+    "portionGrams": 200,
+    "nutrition": {
+      "kcal": 330,
+      "protein": 13,
+      "carb": 52,
+      "fat": 8,
+      "fiber": 2
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-27T00:35:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T00:35:00Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b098e23834ed6877de9b244"
+    },
+    "mealId": {
+      "$oid": "6b098e23834ed6877de9b243"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b74fe"
+    },
+    "foodName": "Phở",
+    "predictionId": {
+      "$oid": "6b098e23834ed6877de9b23f"
+    },
+    "imageUrl": "/food-images/pho.jpg",
+    "portionLabel": "Vừa 485g",
+    "portionGrams": 485,
+    "nutrition": {
+      "kcal": 427,
+      "protein": 24,
+      "carb": 58,
+      "fat": 11,
+      "fiber": 2
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-27T05:15:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T05:15:00Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b098e23834ed6877de9b24a"
+    },
+    "mealId": {
+      "$oid": "6b098e23834ed6877de9b249"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b74ee"
+    },
+    "foodName": "Gỏi cuốn",
+    "predictionId": {
+      "$oid": "6b098e23834ed6877de9b245"
+    },
+    "imageUrl": "/food-images/goi-cuon.jpg",
+    "portionLabel": "Vừa 160g",
+    "portionGrams": 160,
+    "nutrition": {
+      "kcal": 180,
+      "protein": 10,
+      "carb": 28,
+      "fat": 3,
+      "fiber": 2
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-11-27T09:10:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-27T09:10:00Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b23bb1ed789da394f331c0b"
+    },
+    "mealId": {
+      "$oid": "6b23bb1ed789da394f331c0a"
+    },
+    "userId": {
+      "$oid": "6af7d8a9575c3ab937ffd5e4"
+    },
+    "foodId": {
+      "$oid": "6af82dee0a6b89abc01b74a2"
+    },
+    "foodName": "Bánh cuốn",
+    "predictionId": {
+      "$oid": "6b23bb0ed789da394f331c06"
+    },
+    "imageUrl": "file:///var/mobile/Containers/Data/Application/5BF8E827-A1CB-48F8-8058-C6B3DFC39635/Library/Caches/ImagePicker/63B37A75-579F-4BEC-B594-C9331DB6D634.heic",
+    "portionLabel": "Vừa 192g",
+    "portionGrams": 192,
+    "nutrition": {
+      "kcal": 317,
+      "protein": 12.5,
+      "carb": 50,
+      "fat": 7.7
+    },
+    "isCorrected": false,
+    "createdAt": {
+      "$date": "2026-12-17T10:36:14.634Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-17T10:36:14.634Z"
+    },
+    "__v": 0
+  }
+]

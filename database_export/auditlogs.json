@@ -1,0 +1,274 @@
+[
+  {
+    "_id": {
+      "$oid": "6b051284cc1e8bc2db255f16"
+    },
+    "adminId": {
+      "$oid": "6b050c39484bbc0e7fad4205"
+    },
+    "action": "CREATE_FOOD",
+    "targetType": "Food",
+    "targetId": "6b051284cc1e8bc2db255f15",
+    "summary": "Tạo món ăn: Món Test P3",
+    "createdAt": {
+      "$date": "2026-11-24T04:28:52.915Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b051285cc1e8bc2db255f1a"
+    },
+    "adminId": {
+      "$oid": "6b050c39484bbc0e7fad4205"
+    },
+    "action": "DELETE_FOOD",
+    "targetType": "Food",
+    "targetId": "6b051284cc1e8bc2db255f15",
+    "summary": "Xóa vĩnh viễn món ăn: Món Test P3",
+    "createdAt": {
+      "$date": "2026-11-24T04:28:53.512Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b051301917f1dbf8657c514"
+    },
+    "adminId": {
+      "$oid": "6b050c39484bbc0e7fad4205"
+    },
+    "action": "CREATE_FOOD",
+    "targetType": "Food",
+    "targetId": "6b051301917f1dbf8657c513",
+    "summary": "Tạo món ăn: Món SoftDelete Test",
+    "createdAt": {
+      "$date": "2026-11-24T04:30:57.124Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b051301917f1dbf8657c515"
+    },
+    "adminId": {
+      "$oid": "6b050c39484bbc0e7fad4205"
+    },
+    "action": "DELETE_FOOD",
+    "targetType": "Food",
+    "targetId": "6b051301917f1dbf8657c513",
+    "summary": "Xóa vĩnh viễn món ăn: Món SoftDelete Test",
+    "createdAt": {
+      "$date": "2026-11-24T04:30:57.481Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0513176a713a51432f7a54"
+    },
+    "adminId": {
+      "$oid": "6b050c39484bbc0e7fad4205"
+    },
+    "action": "CREATE_FOOD",
+    "targetType": "Food",
+    "targetId": "6b0513176a713a51432f7a53",
+    "summary": "Tạo món ăn: Món SoftDelete Test",
+    "createdAt": {
+      "$date": "2026-11-24T04:31:19.100Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0513176a713a51432f7a55"
+    },
+    "adminId": {
+      "$oid": "6b050c39484bbc0e7fad4205"
+    },
+    "action": "DELETE_FOOD",
+    "targetType": "Food",
+    "targetId": "6b0513176a713a51432f7a53",
+    "summary": "Xóa vĩnh viễn món ăn: Món SoftDelete Test",
+    "createdAt": {
+      "$date": "2026-11-24T04:31:19.411Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b05139306e73a8fa8427905"
+    },
+    "adminId": {
+      "$oid": "6b050c39484bbc0e7fad4205"
+    },
+    "action": "UPDATE_USER",
+    "targetType": "User",
+    "targetId": "6b05139106e73a8fa8427904",
+    "summary": "Cập nhật test_p4_user@smartfood.local: isActive: true -> false",
+    "createdAt": {
+      "$date": "2026-11-24T04:33:23.022Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0513e890d72d3552f03add"
+    },
+    "adminId": {
+      "$oid": "6b050c39484bbc0e7fad4205"
+    },
+    "action": "UPDATE_USER",
+    "targetType": "User",
+    "targetId": "6b0513e890d72d3552f03adc",
+    "summary": "Cập nhật admin2_test@smartfood.local: role: user -> admin",
+    "createdAt": {
+      "$date": "2026-11-24T04:34:48.574Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0513e990d72d3552f03ade"
+    },
+    "adminId": {
+      "$oid": "6b050c39484bbc0e7fad4205"
+    },
+    "action": "UPDATE_USER",
+    "targetType": "User",
+    "targetId": "6b0513e890d72d3552f03adc",
+    "summary": "Cập nhật admin2_test@smartfood.local: role: admin -> user",
+    "createdAt": {
+      "$date": "2026-11-24T04:34:49.033Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0513e990d72d3552f03adf"
+    },
+    "adminId": {
+      "$oid": "6b050c39484bbc0e7fad4205"
+    },
+    "action": "UPDATE_USER",
+    "targetType": "User",
+    "targetId": "6b0513e890d72d3552f03adc",
+    "summary": "Cập nhật admin2_test@smartfood.local: isActive: true -> false",
+    "createdAt": {
+      "$date": "2026-11-24T04:34:49.383Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0513e990d72d3552f03ae0"
+    },
+    "adminId": {
+      "$oid": "6b050c39484bbc0e7fad4205"
+    },
+    "action": "UPDATE_USER",
+    "targetType": "User",
+    "targetId": "6b0513e890d72d3552f03adc",
+    "summary": "Cập nhật admin2_test@smartfood.local: isActive: false -> true",
+    "createdAt": {
+      "$date": "2026-11-24T04:34:49.633Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0516091a6f16a612d6122b"
+    },
+    "adminId": {
+      "$oid": "6b050c39484bbc0e7fad4205"
+    },
+    "action": "EXPORT_PREDICTIONS",
+    "targetType": "AiPrediction",
+    "targetId": "export",
+    "summary": "Xuất 6 dòng (csv), bỏ qua 0 món tự thêm",
+    "createdAt": {
+      "$date": "2026-11-24T04:43:53.248Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b051691295618e9c3baab80"
+    },
+    "adminId": {
+      "$oid": "6b050c39484bbc0e7fad4205"
+    },
+    "action": "UPDATE_FEEDBACK",
+    "targetType": "Feedback",
+    "targetId": "6b0516902e242f0547261662",
+    "summary": "status: pending -> resolved, cập nhật ghi chú",
+    "createdAt": {
+      "$date": "2026-11-24T04:46:09.151Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b051691295618e9c3baab81"
+    },
+    "adminId": {
+      "$oid": "6b050c39484bbc0e7fad4205"
+    },
+    "action": "UPDATE_FEEDBACK",
+    "targetType": "Feedback",
+    "targetId": "6b0516902e242f0547261662",
+    "summary": "status: resolved -> pending",
+    "createdAt": {
+      "$date": "2026-11-24T04:46:09.401Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b051691295618e9c3baab82"
+    },
+    "adminId": {
+      "$oid": "6b050c39484bbc0e7fad4205"
+    },
+    "action": "EXPORT_PREDICTIONS",
+    "targetType": "AiPrediction",
+    "targetId": "export",
+    "summary": "Xuất 7 dòng (csv), bỏ qua 0 món tự thêm",
+    "createdAt": {
+      "$date": "2026-11-24T04:46:09.619Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b098e24834ed6877de9b25c"
+    },
+    "adminId": {
+      "$oid": "6b050c39484bbc0e7fad4205"
+    },
+    "action": "UPDATE_FOOD_IMAGE",
+    "targetType": "Food",
+    "targetId": "system_30_classes",
+    "summary": "Đồng bộ hình ảnh chuẩn và thành phần chế biến cho danh mục 30 món ăn Việt Nam",
+    "createdAt": {
+      "$date": "2026-11-27T14:05:24.461Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b24826eec86429f8e501ed7"
+    },
+    "adminId": {
+      "$oid": "6b050c39484bbc0e7fad4205"
+    },
+    "action": "EXPORT_PREDICTIONS",
+    "targetType": "AiPrediction",
+    "targetId": "export",
+    "summary": "Xuất 11 dòng (csv), bỏ qua 0 món tự thêm",
+    "createdAt": {
+      "$date": "2026-12-18T00:46:38.076Z"
+    },
+    "__v": 0
+  }
+]
